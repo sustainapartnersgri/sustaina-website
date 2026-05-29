@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You — Sustaina Partners</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --forest: #2C5F2D; --leaf-light: #7ab87b; --cream: #F7F5F0;
+  --ink: #181f19; --muted: #6b7b6c; --white: #fdfcfa; --amber: #C8862A;
+  --serif: 'DM Serif Display', Georgia, serif; --sans: 'DM Sans', system-ui, sans-serif;
+}
+body { font-family: var(--sans); background: var(--forest); min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 24px; }
+
+.card {
+  background: var(--white); border-radius: 16px; padding: 56px 48px;
+  max-width: 560px; width: 100%; text-align: center;
+  box-shadow: 0 32px 80px rgba(0,0,0,0.25);
+}
+.check-circle {
+  width: 72px; height: 72px; border-radius: 50%; background: var(--forest);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 28px; font-size: 32px;
+}
+.eyebrow {
+  font-size: 11px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--amber); margin-bottom: 12px;
+}
+h1 {
+  font-family: var(--serif); font-size: 36px; color: var(--ink);
+  line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 16px;
+}
+h1 em { font-style: italic; color: var(--forest); }
+p {
+  font-size: 15px; color: var(--muted); line-height: 1.8;
+  font-weight: 300; margin-bottom: 16px;
+}
+.divider { height: 1px; background: var(--cream); margin: 28px 0; }
+.what-next { text-align: left; }
+.what-next-title { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+.next-item { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 14px; }
+.next-num { width: 24px; height: 24px; border-radius: 50%; background: var(--forest); color: var(--white); font-size: 12px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+.next-text { font-size: 14px; color: var(--ink); line-height: 1.6; font-weight: 300; }
+.next-text strong { font-weight: 500; }
+.btn-home {
+  display: inline-block; margin-top: 32px; background: var(--forest); color: var(--white);
+  font-size: 14px; font-weight: 500; padding: 12px 28px; border-radius: 6px;
+  text-decoration: none; font-family: var(--sans); transition: opacity .18s;
+}
+.btn-home:hover { opacity: .85; }
+.logo { font-family: var(--serif); font-size: 16px; color: rgba(255,255,255,0.5); margin-top: 28px; }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="check-circle">✓</div>
+  <div class="eyebrow">Message received</div>
+  <h1>Thank you for <em>reaching out</em></h1>
+  <p>We've received your information and a member of the Sustaina Partners team will be in touch within one business day to schedule your free 45-minute ESG Readiness Conversation.</p>
+  <p>In the meantime, feel free to take our free ESG Readiness Assessment if you haven't already — it takes 5 minutes and gives you an instant score across Environmental, Social, Governance, and Reporting dimensions.</p>
+
+  <div class="divider"></div>
+
+  <div class="what-next">
+    <div class="what-next-title">What happens next</div>
+    <div class="next-item">
+      <div class="next-num">1</div>
+      <div class="next-text"><strong>We review your submission</strong> — usually within a few hours during business days.</div>
+    </div>
+    <div class="next-item">
+      <div class="next-num">2</div>
+      <div class="next-text"><strong>We reach out to schedule</strong> — you'll hear from us by email or phone within one business day.</div>
+    </div>
+    <div class="next-item">
+      <div class="next-num">3</div>
+      <div class="next-text"><strong>Your 45-minute call</strong> — a senior Sustaina Partners consultant walks through your ESG position, answers your questions, and gives you an honest assessment of what your GRI journey looks like.</div>
+    </div>
+  </div>
+
+  <a href="/" class="btn-home">← Back to Sustaina Partners</a>
+</div>
+
+<div class="logo">Sustaina Partners</div>
+
+</body>
+</html>
