@@ -489,7 +489,12 @@
   #pricing { background: var(--white); padding: 100px 48px; }
   .pricing-header { text-align: center; margin-bottom: 56px; }
   .pricing-header .section-eyebrow { justify-content: center; }
-  .pricing-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2px; max-width: 1100px; margin: 0 auto 48px; }
+  .pricing-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 2px; max-width: 1240px; margin: 0 auto 48px; }
+  .price-card { padding: 40px 28px; }
+  .pricing-grid .price-amount { font-size: 34px; white-space: nowrap; }
+  .price-badge.fast { background: var(--leaf-light); color: var(--white); }
+  @media (max-width: 1100px) { .pricing-grid { grid-template-columns: repeat(2,1fr); } }
+  @media (max-width: 640px) { .pricing-grid { grid-template-columns: 1fr; } }
   .price-card { background: var(--canvas); padding: 40px 36px; position: relative; }
   .price-card.featured { background: var(--leaf); }
   .price-card.featured .price-name,
@@ -538,6 +543,24 @@
     </div>
 
     <div class="pricing-grid">
+
+      <!-- TIER 0 — FAST START -->
+      <div class="price-card">
+        <div class="price-badge fast">Fast start</div>
+        <div class="price-name">Supplier Emissions Response</div>
+        <div class="price-amount">$4.5K–$6.5K</div>
+        <div class="price-period">One-time project &middot; ~30 days from data receipt</div>
+        <div class="price-divider"></div>
+        <ul class="price-features">
+          <li>Scope 1 &amp; 2 emissions inventory (GHG Protocol)</li>
+          <li>One customer questionnaire completed (CDP, EcoVadis or custom)</li>
+          <li>Audit-ready inventory memo</li>
+          <li>Energy hot-spot summary with 3 ways to cut cost and emissions</li>
+          <li>15-day rush available (+25%)</li>
+          <li>100% of fee credited toward the Readiness Report within 6 months</li>
+        </ul>
+        <a href="#contact" class="price-cta light">Get started →</a>
+      </div>
 
       <!-- TIER 1 -->
       <div class="price-card">
@@ -599,7 +622,7 @@
 
     </div>
 
-    <p class="pricing-note">All engagements are fixed-fee and all-inclusive — no hourly rates, no travel surcharges without prior approval. Payment terms: 50% at commencement, 50% on delivery. Questions about which tier is right for you? <a href="#contact" style="color:var(--leaf);text-decoration:none;font-weight:500">Start with a free readiness conversation →</a></p>
+    <p class="pricing-note">All engagements are fixed-fee and all-inclusive — no hourly rates, no travel surcharges without prior approval. Payment terms: 50% at commencement, 50% on delivery (the annual retainer is billed quarterly). Questions about which tier is right for you? <a href="#contact" style="color:var(--leaf);text-decoration:none;font-weight:500">Start with a free readiness conversation →</a></p>
 
     <!-- ADD-ONS -->
     <div class="pricing-addons">
@@ -669,54 +692,55 @@
   <div class="container">
     <div class="section-eyebrow">How we work</div>
     <h2 class="section-h2" style="max-width:600px">From first conversation to published report — and everything after.</h2>
+    <p style="font-size:15px;color:rgba(255,255,255,0.65);max-width:680px;font-weight:300;line-height:1.8;margin:-8px 0 32px;">Timeline shown for a GRI Report &mdash; Core (about 20 weeks). An ESG Readiness Report takes 4&ndash;6 weeks; a Supplier Emissions Response takes about 30 days.</p>
     <div class="process-steps">
       <div class="process-step">
         <div class="process-step-num">01</div>
         <div>
-          <div class="process-step-title">Discovery & scoping</div>
+          <div class="process-step-title">Discovery &amp; scoping</div>
           <div class="process-step-timing">Weeks 1–2</div>
         </div>
-        <div class="process-step-desc">We begin with a deep-dive into your operations, existing data, and stakeholder pressures. We define the reporting boundary, identify relevant GRI standards, and align on scope — so everyone knows exactly what we're building and why.</div>
+        <div class="process-step-desc">We start with your operations, existing data, and the customer or owner requests driving the work. We set the reporting boundary and period, name a data owner at each site, and agree on scope — so everyone knows exactly what we're building and why.</div>
       </div>
       <div class="process-step">
         <div class="process-step-num">02</div>
         <div>
           <div class="process-step-title">Materiality assessment</div>
-          <div class="process-step-timing">Weeks 2–5</div>
+          <div class="process-step-timing">Weeks 2–7</div>
         </div>
-        <div class="process-step-desc">We facilitate stakeholder surveys, internal interviews, and impact scoring to identify the ESG topics that matter most to your business and your stakeholders. The result is a materiality matrix and a prioritized topic list that drives the entire program.</div>
+        <div class="process-step-desc">We run stakeholder surveys, interviews with customers, owners, employees and suppliers, and impact scoring under GRI 3. Your leadership team approves the final list of material topics that drives the entire report.</div>
       </div>
       <div class="process-step">
         <div class="process-step-num">03</div>
         <div>
-          <div class="process-step-title">ESG strategy & roadmap</div>
-          <div class="process-step-timing">Weeks 4–8</div>
+          <div class="process-step-title">Data collection &amp; emissions</div>
+          <div class="process-step-timing">Weeks 4–12</div>
         </div>
-        <div class="process-step-desc">Based on your materiality results and operational context, we develop a 3-year ESG strategy — with clear goals, measurable targets, initiative priorities, and governance structure. This becomes the backbone of everything you report.</div>
+        <div class="process-step-desc">We deploy structured templates at every facility to capture energy, emissions, water, waste, safety, and workforce data, with a weekly check-in per site. We validate the data and calculate Scope 1 and 2 emissions using the GHG Protocol.</div>
       </div>
       <div class="process-step">
         <div class="process-step-num">04</div>
         <div>
-          <div class="process-step-title">Data collection & verification</div>
-          <div class="process-step-timing">Weeks 4–12</div>
+          <div class="process-step-title">GRI report writing &amp; review</div>
+          <div class="process-step-timing">Weeks 11–19</div>
         </div>
-        <div class="process-step-desc">We deploy structured data collection templates across your facilities and functions — capturing emissions, energy, water, waste, safety, and workforce data. We verify, reconcile, and calculate emissions in line with GHG Protocol methodology.</div>
+        <div class="process-step-desc">We write all applicable GRI 2, 3 and topic disclosures with management-approach narratives. Your team gets two structured review rounds, and your CEO signs off before anything is published.</div>
       </div>
       <div class="process-step">
         <div class="process-step-num">05</div>
         <div>
-          <div class="process-step-title">GRI report writing & design</div>
-          <div class="process-step-timing">Weeks 10–16</div>
+          <div class="process-step-title">Design, publish &amp; hand over</div>
+          <div class="process-step-timing">Weeks 18–20</div>
         </div>
-        <div class="process-step-desc">Our team writes all GRI disclosures, narrative sections, and the required GRI content index. We put the report through multiple review rounds with your team, then hand it to our designers for layout. You receive a publication-ready PDF and web-ready version.</div>
+        <div class="process-step-desc">We build the GRI content index and design a publication-ready PDF and web version. You publish, we notify GRI, and we hand over a Year 2 data kit so next year's report is faster.</div>
       </div>
       <div class="process-step">
         <div class="process-step-num">06</div>
         <div>
-          <div class="process-step-title">Publish, embed & renew</div>
-          <div class="process-step-timing">Ongoing</div>
+          <div class="process-step-title">Year-round support</div>
+          <div class="process-step-timing">Ongoing (retainer)</div>
         </div>
-        <div class="process-step-desc">After publication, we don't disappear. We transition into year-round performance management — tracking KPIs quarterly, supporting investor and customer ESG questionnaires, and preparing your data and systems for a stronger second report the following year.</div>
+        <div class="process-step-desc">With the annual retainer, we add Scope 3 mapping, a supplier ESG questionnaire program, a 3-year ESG strategy and roadmap, quarterly performance reviews, two board presentations a year, and support on customer and investor questionnaires.</div>
       </div>
     </div>
   </div>
@@ -1005,10 +1029,10 @@
     <div class="asg-intro">
       <div class="section-eyebrow" style="justify-content:center;color:var(--amber)">Free tool</div>
       <h2 class="section-h2" style="color:var(--white);text-align:center">How ESG-ready is your <em style="color:var(--leaf-light)">manufacturing business?</em></h2>
-      <p>Answer 20 questions across five ESG dimensions. Get your readiness score instantly — with personalized recommendations showing exactly where to focus first.</p>
+      <p>Answer 14 quick questions about your company and four ESG areas. Get your readiness score instantly — with personalized recommendations showing exactly where to focus first.</p>
       <div class="asg-meta">
         <div class="asg-meta-item"><div class="asg-meta-dot"></div>5–8 minutes</div>
-        <div class="asg-meta-item"><div class="asg-meta-dot"></div>20 questions</div>
+        <div class="asg-meta-item"><div class="asg-meta-dot"></div>14 questions</div>
         <div class="asg-meta-item"><div class="asg-meta-dot"></div>Instant score & recommendations</div>
         <div class="asg-meta-item"><div class="asg-meta-dot"></div>No obligation</div>
       </div>
@@ -1038,7 +1062,7 @@
       <div class="asg-section active" id="asg-sec-0">
         <div class="asg-section-eyebrow">Before we begin</div>
         <h3 class="asg-section-title">Tell us about <em>yourself</em></h3>
-        <p class="asg-section-desc">We'll use this to send your personalized results. No spam — just your score and an optional invitation to discuss findings with our team.</p>
+        <p class="asg-section-desc">You'll see your score instantly. We'll only use your details to follow up on your results — no spam.</p>
         <div class="asg-contact-grid">
           <div class="asg-fg"><label class="asg-label">First name *</label><input class="asg-input" type="text" id="asg-first" placeholder="Jane"></div>
           <div class="asg-fg"><label class="asg-label">Last name *</label><input class="asg-input" type="text" id="asg-last" placeholder="Smith"></div>
@@ -1335,9 +1359,9 @@ function asgShowResults() {
   }
   setTimeout(function(){ document.querySelectorAll('.asg-bar-fill').forEach(function(el){ el.style.width=el.dataset.pct+'%'; }); }, 150);
   var sorted = Object.entries(dimScores).sort(function(a,b){ return a[1].pct-b[1].pct; });
-  document.getElementById('asg-meaning').innerHTML = '<p style="margin-bottom:10px">Your score of <strong>'+final+'/100</strong> places you in the <strong>'+tier+'</strong> tier.</p><p style="margin-bottom:10px">Your strongest area is <strong>'+Object.entries(dimScores).sort(function(a,b){return b[1].pct-a[1].pct;})[0][1].label+'</strong> ('+Object.entries(dimScores).sort(function(a,b){return b[1].pct-a[1].pct;})[0][1].pct+'%) and your biggest opportunity is <strong>'+sorted[0][1].label+'</strong> ('+sorted[0][1].pct+'%).</p><p>A GRI-aligned report is '+(final>=50?'achievable within 6–9 months with the right partner.':'a realistic 12–18 month journey starting with strategy and data foundation.')+'</p>';
+  document.getElementById('asg-meaning').innerHTML = '<p style="margin-bottom:10px">Your score of <strong>'+final+'/100</strong> places you in the <strong>'+tier+'</strong> tier.</p><p style="margin-bottom:10px">Your strongest area is <strong>'+Object.entries(dimScores).sort(function(a,b){return b[1].pct-a[1].pct;})[0][1].label+'</strong> ('+Object.entries(dimScores).sort(function(a,b){return b[1].pct-a[1].pct;})[0][1].pct+'%) and your biggest opportunity is <strong>'+sorted[0][1].label+'</strong> ('+sorted[0][1].pct+'%).</p><p>A GRI-aligned report is '+(final>=50?'achievable in about 3–5 months with the right partner.':'a realistic path: start with a 4–6 week Readiness Report to build the foundation, then a 3–5 month GRI report.')+'</p>';
   var recs=[];
-  if (dimScores.environmental.pct<50) recs.push({p:'high',t:'Establish Scope 1 & 2 emissions baseline',d:'Start with a GHG Protocol-aligned emissions inventory. This is the #1 ask from customers and investors.'});
+  if (dimScores.environmental.pct<50) recs.push({p:'high',t:'Establish Scope 1 & 2 emissions baseline',d:'Start with a GHG Protocol-aligned emissions inventory. This is the #1 ask from customers and investors — our Supplier Emissions Response delivers it in about 30 days.'});
   if (dimScores.social.pct<50) recs.push({p:'high',t:'Formalize OHS reporting and supply chain due diligence',d:'GRI 403 (Health & Safety) and GRI 408/409 (Labor Standards) are the highest-scrutiny disclosures for manufacturers.'});
   if (dimScores.governance.pct<50) recs.push({p:'high',t:'Establish ESG governance structure',d:'Assign C-suite ownership of ESG and develop a board reporting cadence. Without governance, ESG programs stall.'});
   if (dimScores.reporting.pct<50) recs.push({p:'high',t:'Build your ESG data collection infrastructure',d:'Consistent data collection across all facilities is the most time-consuming part of GRI reporting. Start now.'});
