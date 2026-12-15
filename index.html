@@ -224,7 +224,7 @@
   .benefits-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2px; margin-bottom: 64px; }
   .benefit-card { background: var(--white); padding: 36px 30px; transition: background .2s; }
   .benefit-card:hover { background: var(--canvas-warm); }
-  .benefit-icon { font-size: 28px; margin-bottom: 16px; }
+  .benefit-icon { font-family: var(--serif); font-size: 30px; color: var(--leaf-pale); line-height: 1; margin-bottom: 16px; }
   .benefit-title { font-family: var(--serif); font-size: 20px; color: var(--ink); margin-bottom: 12px; line-height: 1.2; }
   .benefit-desc { font-size: 14px; color: var(--ink-soft); line-height: 1.8; font-weight: 300; }
   .esg-pillars { margin-bottom: 64px; }
@@ -278,6 +278,29 @@
   .form-success-step:last-child { border-bottom: none; }
   .form-success-num { width: 24px; height: 24px; border-radius: 50%; background: var(--leaf); color: white; font-size: 12px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px; }
   .form-success-text { font-size: 14px; color: var(--ink-soft); line-height: 1.6; font-weight: 300; }
+  /* Founder */
+  #founder { background: var(--canvas-warm); }
+  .founder-grid { display: grid; grid-template-columns: 340px 1fr; gap: 72px; align-items: start; }
+  .founder-card { background: var(--white); padding: 36px 32px; border-radius: 4px; text-align: center; }
+  .founder-photo { width: 168px; height: 168px; border-radius: 50%; object-fit: cover; margin: 0 auto 20px; display: block; }
+  .founder-initials { background: var(--leaf); color: var(--white); font-family: var(--serif); font-size: 56px; display: flex; align-items: center; justify-content: center; }
+  .founder-name { font-family: var(--serif); font-size: 26px; color: var(--ink); }
+  .founder-role { font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--leaf); margin: 6px 0 20px; }
+  .founder-facts { list-style: none; text-align: left; border-top: 1px solid var(--canvas-warm); padding-top: 16px; margin-bottom: 18px; }
+  .founder-facts li { font-size: 14px; color: var(--ink-soft); padding: 6px 0 6px 18px; position: relative; font-weight: 300; }
+  .founder-facts li::before { content: ''; position: absolute; left: 0; top: 14px; width: 7px; height: 7px; border-radius: 50%; background: var(--leaf-light); }
+  .founder-links { display: flex; flex-direction: column; gap: 6px; }
+  .founder-links a { font-size: 14px; color: var(--leaf); text-decoration: none; font-weight: 500; word-break: break-word; }
+  .founder-sample { margin-top: 28px; background: var(--white); border-left: 3px solid var(--amber); padding: 22px 26px; }
+  .founder-sample-title { font-family: var(--serif); font-size: 20px; color: var(--ink); margin-bottom: 6px; }
+  .founder-sample p { font-size: 14px; color: var(--ink-soft); font-weight: 300; line-height: 1.7; margin-bottom: 10px; }
+  .founder-sample-link { font-size: 14px; font-weight: 500; color: var(--leaf); text-decoration: none; }
+  .contact-direct a { color: var(--leaf); text-decoration: none; font-weight: 500; }
+  .footer-contact { margin-top: 18px; display: flex; flex-direction: column; gap: 6px; }
+  .footer-contact a, .footer-legal a { color: rgba(255,255,255,0.6); text-decoration: none; font-size: 14px; }
+  .footer-contact a:hover, .footer-legal a:hover { color: var(--white); }
+  .footer-legal { display: flex; gap: 18px; }
+  @media (max-width: 900px) { .founder-grid { grid-template-columns: 1fr; gap: 40px; } .founder-card { max-width: 420px; } }
   footer { background: var(--canvas-dark); padding: 60px 48px; }
   .footer-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 60px; }
   .footer-logo { font-family: var(--serif); font-size: 26px; color: var(--white); margin-bottom: 12px; }
@@ -289,6 +312,22 @@
   .footer-bottom { max-width: 1100px; margin: 48px auto 0; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08); display: flex; justify-content: space-between; align-items: center; }
   .footer-bottom p { font-size: 13px; color: rgba(255,255,255,0.3); font-weight: 300; }
 
+  /* Phone layout */
+  @media (max-width: 900px) {
+    nav { padding-left: 20px; padding-right: 20px; }
+    .nav-links { display: none; }
+    section { padding: 72px 20px; }
+    .hero-grid, .about-grid, .about-values, .services-header, .services-grid, .gri-band .container, .contact-grid,
+    .edu-intro, .benefits-grid, .pillars-row, .cost-of-nothing, .gri-explainer-inner, .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+    .intro-band .container { flex-direction: column; gap: 24px; align-items: flex-start; }
+    .process-step { grid-template-columns: 1fr; gap: 12px; }
+    .cost-of-nothing { padding: 36px 24px; }
+    .hero-bg-text { display: none; }
+    .about-right { padding-top: 0; }
+    footer { padding: 48px 20px; }
+    .footer-bottom { flex-direction: column; gap: 12px; align-items: flex-start; }
+  }
+  @media (max-width: 640px) { .addons-grid { grid-template-columns: 1fr; } .addon-item { flex-wrap: wrap; } .form-row { grid-template-columns: 1fr; } .gri-standards, .gri-stat-row { grid-template-columns: 1fr 1fr; } }
   /* ANIMATIONS */
   @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
   .fade-up { animation: fadeUp .7s ease both; }
@@ -348,7 +387,7 @@
 <!-- INTRO BAND -->
 <div class="intro-band">
   <div class="container">
-    <p class="intro-band-quote">Your customers are asking. Your investors are asking. Regulators are coming. The question isn't <em>whether</em> you need ESG — it's whether you have the right partner to get it right.</p>
+    <p class="intro-band-quote">Your customers are asking. Your owners and lenders are asking. The question isn't <em>whether</em> you need ESG — it's whether you have the right partner to get it right.</p>
     <div class="intro-band-right">
       <p>Sustaina Partners was built for mid-market manufacturers who face the same ESG expectations as large enterprises — but don't have a sustainability team sitting in-house. We become that team.</p>
     </div>
@@ -364,7 +403,7 @@
         <h2 class="section-h2">We built this firm for <em>manufacturers</em>, not for everyone.</h2>
         <p class="section-p">Most ESG firms are generalists. They work across every industry, with every framework, for clients of every size. That breadth means you spend half your engagement educating your consultant on how a factory actually works.</p>
         <p class="section-p">Sustaina Partners is different. We specialize exclusively in manufacturing and supply chain — which means we arrive already fluent in Scope 1 emissions from energy-intensive operations, water and waste intensity on the plant floor, occupational health and safety metrics, and the ESG risks that run through your upstream suppliers.</p>
-        <p class="section-p">Our internal team stays with clients year over year. You build a real relationship — not a rotating cast of subcontractors who have to relearn your business every reporting cycle.</p>
+        <p class="section-p">You work directly with our founder on every engagement, year over year. You build a real relationship — not a rotating cast of junior staff who have to relearn your business every reporting cycle.</p>
         <div class="about-pillars">
           <div class="pillar">
             <div class="pillar-num">01</div>
@@ -401,6 +440,42 @@
             <div class="value-title">Long-term partnership</div>
             <div class="value-desc">ESG is a multi-year journey. We're designed to be your partner at every stage — not a one-report vendor.</div>
           </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<section id="founder">
+  <div class="container">
+    <div class="founder-grid">
+      <div class="founder-card">
+        <!-- To use a photo: upload nate.jpg to the repo, then replace the next line with:
+             <img class="founder-photo" src="/nate.jpg" alt="Nate Lewis, founder of Sustaina Partners"> -->
+        <div class="founder-photo founder-initials" aria-hidden="true">NL</div>
+        <div class="founder-name">Nate Lewis</div>
+        <div class="founder-role">Founder &amp; Principal</div>
+        <ul class="founder-facts">
+          <li>~30 years in manufacturing operations</li>
+          <li>U.S. Air Force veteran</li>
+          <li>Based in metro Atlanta, Georgia</li>
+        </ul>
+        <div class="founder-links">
+          <a href="mailto:info@sustainapartnersgri.com">info@sustainapartnersgri.com</a>
+          <a href="tel:+13364579034">336-457-9034</a>
+        </div>
+      </div>
+      <div>
+        <div class="section-eyebrow">Who you'll work with</div>
+        <h2 class="section-h2">An operations person who <em>speaks ESG</em> — not the other way around.</h2>
+        <p class="section-p">Sustaina Partners was founded by Nate Lewis, who has spent nearly 30 years inside manufacturing operations. He has worked on plant floors and alongside operations leaders on the numbers that run a factory: energy use, scrap and waste, safety and throughput.</p>
+        <p class="section-p">That background is why Sustaina Partners works only with manufacturers. Nate knows where the meter readings, waste tickets and OSHA logs live, who owns them, and how to collect them without pulling your team off production. He started the firm to help mid-market manufacturers answer customer ESG requests with real data and to build programs that also cut cost.</p>
+        <p class="section-p">Every engagement is led by Nate personally, from the first call to the published report. You won't be handed off to junior staff.</p>
+        <div class="founder-sample">
+          <div class="founder-sample-title">See the work before you buy</div>
+          <p>We'll send you a complete sample GRI report prepared for a fictional precision-parts manufacturer, so you can see exactly what you get.</p>
+          <a class="founder-sample-link" href="mailto:info@sustainapartnersgri.com?subject=Sample%20GRI%20report%20request">Request the sample report →</a>
         </div>
       </div>
     </div>
@@ -522,6 +597,13 @@
   .price-cta.white:hover { background: var(--canvas); }
   .price-cta.dark { background: var(--canvas-dark); color: var(--white); }
   .price-cta.dark:hover { opacity: .85; }
+  .partner-band { max-width: 1240px; margin: -46px auto 48px; background: var(--canvas); display: grid; grid-template-columns: 1fr 1.4fr; gap: 48px; padding: 40px 36px; border-top: 2px solid var(--white); }
+  .partner-amount { font-family: var(--serif); font-size: 40px; color: var(--ink); line-height: 1; margin-bottom: 6px; }
+  .partner-amount span { font-size: 18px; color: var(--ink-muted); }
+  .partner-cta { display: inline-block; margin-top: 8px; }
+  .partner-features { columns: 2; column-gap: 32px; align-self: center; }
+  .partner-features li { break-inside: avoid; }
+  @media (max-width: 900px) { .partner-band { grid-template-columns: 1fr; margin-top: 0; } .partner-features { columns: 1; } }
   .pricing-note { text-align: center; font-size: 14px; color: var(--ink-muted); font-weight: 300; max-width: 600px; margin: 0 auto; line-height: 1.8; }
   .pricing-addons { max-width: 1100px; margin: 48px auto 0; }
   .addons-label { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 16px; display: flex; align-items: center; gap: 12px; }
@@ -544,12 +626,11 @@
 
     <div class="pricing-grid">
 
-      <!-- TIER 0 — FAST START -->
       <div class="price-card">
         <div class="price-badge fast">Fast start</div>
         <div class="price-name">Supplier Emissions Response</div>
-        <div class="price-amount">$4.5K–$6.5K</div>
-        <div class="price-period">One-time project &middot; ~30 days from data receipt</div>
+        <div class="price-amount">From $7K</div>
+        <div class="price-period">+$1.5K per additional site &middot; ~30 days from data receipt</div>
         <div class="price-divider"></div>
         <ul class="price-features">
           <li>Scope 1 &amp; 2 emissions inventory (GHG Protocol)</li>
@@ -557,22 +638,21 @@
           <li>Audit-ready inventory memo</li>
           <li>Energy hot-spot summary with 3 ways to cut cost and emissions</li>
           <li>15-day rush available (+25%)</li>
-          <li>100% of fee credited toward the Readiness Report within 6 months</li>
+          <li>50% of fee credited toward the Readiness Report if you upgrade within 6 months</li>
         </ul>
         <a href="#contact" class="price-cta light">Get started →</a>
       </div>
 
-      <!-- TIER 1 -->
       <div class="price-card">
         <div class="price-badge starter">Starter</div>
         <div class="price-name">ESG Readiness Report</div>
-        <div class="price-amount">$8K–$15K</div>
-        <div class="price-period">One-time project &middot; 4&ndash;6 weeks</div>
+        <div class="price-amount">From $17.5K</div>
+        <div class="price-period">+$3.5K per additional site &middot; 4&ndash;6 weeks</div>
         <div class="price-divider"></div>
         <ul class="price-features">
-          <li>Materiality assessment & stakeholder surveys</li>
+          <li>Materiality assessment &amp; stakeholder surveys</li>
           <li>ESG gap analysis vs. GRI best practice</li>
-          <li>Priority topic identification & ranking</li>
+          <li>Priority topic identification &amp; ranking</li>
           <li>12-month ESG roadmap with initiatives</li>
           <li>GRI data collection templates</li>
           <li>Readiness Report PDF + leadership presentation</li>
@@ -580,15 +660,32 @@
         <a href="#contact" class="price-cta light">Get started →</a>
       </div>
 
-      <!-- TIER 2 — FEATURED -->
       <div class="price-card featured">
         <div class="price-badge popular">&#9733; Most Popular</div>
-        <div class="price-name">GRI Report &mdash; Core</div>
-        <div class="price-amount">$25K–$45K</div>
-        <div class="price-period">Project-based &middot; 3&ndash;5 months</div>
+        <div class="price-name">GRI Essentials</div>
+        <div class="price-amount">From $29K</div>
+        <div class="price-period">+$4.5K per additional site &middot; ~12 weeks</div>
         <div class="price-divider"></div>
         <ul class="price-features">
-          <li>Full materiality assessment & stakeholder engagement</li>
+          <li>Your first sustainability report, prepared &ldquo;with reference to&rdquo; the GRI Standards</li>
+          <li>Focused materiality: leadership &amp; customer interviews</li>
+          <li>Data and disclosures for your 6&ndash;8 most material topics</li>
+          <li>Scope 1 &amp; 2 emissions (GHG Protocol)</li>
+          <li>GRI content index</li>
+          <li>Designed, publication-ready PDF</li>
+          <li>Monthly plan available: about $9,700 &times; 3</li>
+        </ul>
+        <a href="#contact" class="price-cta white">Get started →</a>
+      </div>
+
+      <div class="price-card">
+        <div class="price-badge enterprise">Full report</div>
+        <div class="price-name">GRI Report &mdash; Core</div>
+        <div class="price-amount">From $51K</div>
+        <div class="price-period">$40K after a Readiness Report &middot; +$6.5K per additional site &middot; 3&ndash;5 months</div>
+        <div class="price-divider"></div>
+        <ul class="price-features">
+          <li>Full materiality assessment &amp; stakeholder engagement</li>
           <li>ESG data collection across all facilities</li>
           <li>Scope 1 &amp; 2 emissions calculations (GHG Protocol)</li>
           <li>All applicable GRI 200/300/400 disclosures written</li>
@@ -597,32 +694,32 @@
           <li>Two client review rounds</li>
           <li>Year 2 data kit &amp; templates</li>
         </ul>
-        <a href="#contact" class="price-cta white">Get started →</a>
-      </div>
-
-      <!-- TIER 3 -->
-      <div class="price-card">
-        <div class="price-badge enterprise">Enterprise</div>
-        <div class="price-name">GRI Report + Annual Retainer</div>
-        <div class="price-amount">$55K–$85K</div>
-        <div class="price-period">Annual engagement &middot; Billed quarterly</div>
-        <div class="price-divider"></div>
-        <ul class="price-features">
-          <li>Everything in GRI Core</li>
-          <li>Scope 3 supply chain emissions mapping</li>
-          <li>Supplier ESG questionnaire program</li>
-          <li>ESG strategy &amp; 3-year roadmap</li>
-          <li>4 quarterly ESG performance reviews</li>
-          <li>2 board ESG presentations per year</li>
-          <li>Investor &amp; customer questionnaire support</li>
-          <li>Year 2 readiness package</li>
-        </ul>
         <a href="#contact" class="price-cta dark">Get started →</a>
       </div>
 
     </div>
 
-    <p class="pricing-note">All engagements are fixed-fee and all-inclusive — no hourly rates, no travel surcharges without prior approval. Payment terms: 50% at commencement, 50% on delivery (the annual retainer is billed quarterly). Questions about which tier is right for you? <a href="#contact" style="color:var(--leaf);text-decoration:none;font-weight:500">Start with a free readiness conversation →</a></p>
+    <!-- ESG PARTNER RETAINER -->
+    <div class="partner-band">
+      <div class="partner-left">
+        <div class="price-badge enterprise">Year-round</div>
+        <div class="price-name">ESG Partner retainer</div>
+        <div class="partner-amount">$4,000<span>/month</span></div>
+        <div class="price-period">12-month term &middot; +$500/month per additional site &middot; usually paired with a GRI report</div>
+        <a href="#contact" class="price-cta dark partner-cta">Talk to us →</a>
+      </div>
+      <ul class="price-features partner-features">
+        <li>Customer &amp; investor questionnaire support (CDP, EcoVadis, custom)</li>
+        <li>Scope 3 supply chain emissions mapping</li>
+        <li>ESG strategy &amp; 3-year roadmap</li>
+        <li>Supplier ESG questionnaire program</li>
+        <li>4 quarterly ESG performance reviews</li>
+        <li>2 board ESG presentations per year</li>
+        <li>Year 2 readiness package</li>
+      </ul>
+    </div>
+
+    <p class="pricing-note">All engagements are fixed-fee and all-inclusive — no hourly rates, no travel surcharges without prior approval. Prices shown are for one facility; each additional site is quoted at the per-site rate. Payment terms: 50% at commencement and 50% on delivery, or a monthly payment plan on any project. The ESG Partner retainer is billed monthly. Questions about which tier is right for you? <a href="#contact" style="color:var(--leaf);text-decoration:none;font-weight:500">Start with a free readiness conversation →</a></p>
 
     <!-- ADD-ONS -->
     <div class="pricing-addons">
@@ -692,7 +789,7 @@
   <div class="container">
     <div class="section-eyebrow">How we work</div>
     <h2 class="section-h2" style="max-width:600px">From first conversation to published report — and everything after.</h2>
-    <p style="font-size:15px;color:rgba(255,255,255,0.65);max-width:680px;font-weight:300;line-height:1.8;margin:-8px 0 32px;">Timeline shown for a GRI Report &mdash; Core (about 20 weeks). An ESG Readiness Report takes 4&ndash;6 weeks; a Supplier Emissions Response takes about 30 days.</p>
+    <p style="font-size:15px;color:rgba(255,255,255,0.65);max-width:680px;font-weight:300;line-height:1.8;margin:-8px 0 32px;">Timeline shown for a GRI Report &mdash; Core (about 20 weeks). GRI Essentials takes about 12 weeks, an ESG Readiness Report 4&ndash;6 weeks, and a Supplier Emissions Response about 30 days.</p>
     <div class="process-steps">
       <div class="process-step">
         <div class="process-step-num">01</div>
@@ -738,9 +835,9 @@
         <div class="process-step-num">06</div>
         <div>
           <div class="process-step-title">Year-round support</div>
-          <div class="process-step-timing">Ongoing (retainer)</div>
+          <div class="process-step-timing">Ongoing (ESG Partner)</div>
         </div>
-        <div class="process-step-desc">With the annual retainer, we add Scope 3 mapping, a supplier ESG questionnaire program, a 3-year ESG strategy and roadmap, quarterly performance reviews, two board presentations a year, and support on customer and investor questionnaires.</div>
+        <div class="process-step-desc">With the ESG Partner retainer ($4,000/month), we add Scope 3 mapping, a supplier ESG questionnaire program, a 3-year ESG strategy and roadmap, quarterly performance reviews, two board presentations a year, and support on customer and investor questionnaires.</div>
       </div>
     </div>
   </div>
@@ -764,32 +861,32 @@
     <!-- 6 Benefits -->
     <div class="benefits-grid">
       <div class="benefit-card">
-        <div class="benefit-icon">🏢</div>
+        <div class="benefit-icon">01</div>
         <div class="benefit-title">Protect & win customer contracts</div>
-        <div class="benefit-desc">Over 80% of Fortune 500 procurement teams now require ESG disclosure from their suppliers. A published GRI report is your proof of compliance — and your competitive edge when customers are choosing between suppliers.</div>
+        <div class="benefit-desc">Large manufacturers and OEMs increasingly ask suppliers for emissions data and ESG disclosure through questionnaires like CDP and EcoVadis. A credible answer protects the business you have — and sets you apart when customers are choosing between suppliers.</div>
       </div>
       <div class="benefit-card">
-        <div class="benefit-icon">💰</div>
+        <div class="benefit-icon">02</div>
         <div class="benefit-title">Access better capital & financing</div>
-        <div class="benefit-desc">ESG-credentialed companies consistently access more favorable lending terms, attract ESG-focused investors, and receive higher valuations in M&A transactions. Lenders and PE firms are embedding ESG into their due diligence — be ready when they ask.</div>
+        <div class="benefit-desc">Lenders, private equity owners and acquirers increasingly include ESG questions in their due diligence. Having your data organized and your program documented means you can answer quickly when they ask.</div>
       </div>
       <div class="benefit-card">
-        <div class="benefit-icon">⚖️</div>
+        <div class="benefit-icon">03</div>
         <div class="benefit-title">Stay ahead of regulation</div>
-        <div class="benefit-desc">The EU Corporate Sustainability Reporting Directive (CSRD) and SEC climate disclosure rules are expanding rapidly. Mid-market manufacturers who export to Europe or have US public market ambitions need to prepare now — not when the deadline arrives.</div>
+        <div class="benefit-desc">Disclosure rules for large companies, such as California&rsquo;s climate reporting laws and the EU&rsquo;s sustainability reporting rules, keep changing. Most mid-market manufacturers aren&rsquo;t covered directly, but their largest customers are — and those customers pass data requests down the supply chain.</div>
       </div>
       <div class="benefit-card">
-        <div class="benefit-icon">⚡</div>
+        <div class="benefit-icon">04</div>
         <div class="benefit-title">Reduce operational costs</div>
-        <div class="benefit-desc">Tracking energy, water, and waste isn't just good for the environment — it almost always reveals cost reduction opportunities. Manufacturers who build ESG programs consistently find efficiency gains that more than offset the cost of the program itself.</div>
+        <div class="benefit-desc">Tracking energy, water, and waste isn't just good for the environment — it almost always reveals cost reduction opportunities. Measuring energy, scrap and waste by site often uncovers savings that help pay for the program.</div>
       </div>
       <div class="benefit-card">
-        <div class="benefit-icon">👥</div>
+        <div class="benefit-icon">05</div>
         <div class="benefit-title">Attract & retain top talent</div>
         <div class="benefit-desc">Younger workers increasingly choose employers based on their environmental and social values. A credible ESG program — and a published report to prove it — is one of the most effective talent attraction tools a manufacturer can have in a competitive labor market.</div>
       </div>
       <div class="benefit-card">
-        <div class="benefit-icon">🌍</div>
+        <div class="benefit-icon">06</div>
         <div class="benefit-title">Build a lasting legacy</div>
         <div class="benefit-desc">Beyond compliance and commercial benefit, ESG is how your company accounts for its impact on the communities where you operate, the workers in your supply chain, and the planet your customers' children will inherit. That accountability is what separates good businesses from great ones.</div>
       </div>
@@ -854,24 +951,24 @@
     <div class="cost-of-nothing">
       <div class="con-left">
         <h3>The cost of <em>doing nothing</em> is higher than the cost of getting started.</h3>
-        <p>Many mid-market manufacturers delay ESG because it feels complex, expensive, or premature. The data tells a different story. The financial, reputational, and operational risks of inaction are growing every year — and the companies building their programs now will have a significant advantage over those who wait.</p>
+        <p>Many mid-market manufacturers delay ESG because it feels complex, expensive or premature. But customer requests don&rsquo;t wait for you to be ready, and the companies that build their data now answer faster, with less disruption, than those who scramble when a deadline lands.</p>
       </div>
       <div class="con-stats">
         <div class="con-stat">
-          <div class="con-stat-num">80%+</div>
-          <div class="con-stat-desc">of Fortune 500 procurement teams require ESG data from suppliers — manufacturers without a program risk losing Tier 1 contracts</div>
+          <div class="con-stat-num">1 request</div>
+          <div class="con-stat-desc">is often all it takes. A single customer questionnaire can decide whether you stay on an approved-supplier list.</div>
         </div>
         <div class="con-stat">
-          <div class="con-stat-num">$0</div>
-          <div class="con-stat-desc">is what your ESG program costs you if efficiency gains from energy and waste reduction offset the investment — which they frequently do</div>
+          <div class="con-stat-num">Scope 3</div>
+          <div class="con-stat-desc">Your emissions are part of your customers&rsquo; Scope 3 footprint. When they set reduction targets, they need numbers from you.</div>
         </div>
         <div class="con-stat">
-          <div class="con-stat-num">2026–27</div>
-          <div class="con-stat-desc">is when mid-market manufacturers with EU customers or US public market exposure come into scope for mandatory climate disclosure</div>
+          <div class="con-stat-num">~30 days</div>
+          <div class="con-stat-desc">is how quickly we can deliver a Scope 1 &amp; 2 inventory and a completed customer questionnaire.</div>
         </div>
         <div class="con-stat">
-          <div class="con-stat-num">25%+</div>
-          <div class="con-stat-desc">CAGR of the ESG consulting market through 2031 — the window to establish credibility before competitors do is open now, not later</div>
+          <div class="con-stat-num">Year 2</div>
+          <div class="con-stat-desc">costs less. Once your data system is in place, every report after the first takes far less effort.</div>
         </div>
       </div>
     </div>
@@ -1042,7 +1139,7 @@
     <div class="asg-progress-wrap" id="asg-progress-wrap">
       <div class="asg-progress-top">
         <span class="asg-progress-label" id="asg-prog-label">Getting started</span>
-        <span class="asg-progress-count" id="asg-prog-count">Section 1 of 6</span>
+        <span class="asg-progress-count" id="asg-prog-count">Getting started</span>
       </div>
       <div class="asg-progress-bar"><div class="asg-progress-fill" id="asg-prog-fill"></div></div>
       <div class="asg-pills">
@@ -1359,7 +1456,7 @@ function asgShowResults() {
   }
   setTimeout(function(){ document.querySelectorAll('.asg-bar-fill').forEach(function(el){ el.style.width=el.dataset.pct+'%'; }); }, 150);
   var sorted = Object.entries(dimScores).sort(function(a,b){ return a[1].pct-b[1].pct; });
-  document.getElementById('asg-meaning').innerHTML = '<p style="margin-bottom:10px">Your score of <strong>'+final+'/100</strong> places you in the <strong>'+tier+'</strong> tier.</p><p style="margin-bottom:10px">Your strongest area is <strong>'+Object.entries(dimScores).sort(function(a,b){return b[1].pct-a[1].pct;})[0][1].label+'</strong> ('+Object.entries(dimScores).sort(function(a,b){return b[1].pct-a[1].pct;})[0][1].pct+'%) and your biggest opportunity is <strong>'+sorted[0][1].label+'</strong> ('+sorted[0][1].pct+'%).</p><p>A GRI-aligned report is '+(final>=50?'achievable in about 3–5 months with the right partner.':'a realistic path: start with a 4–6 week Readiness Report to build the foundation, then a 3–5 month GRI report.')+'</p>';
+  document.getElementById('asg-meaning').innerHTML = '<p style="margin-bottom:10px">Your score of <strong>'+final+'/100</strong> places you in the <strong>'+tier+'</strong> tier.</p><p style="margin-bottom:10px">Your strongest area is <strong>'+Object.entries(dimScores).sort(function(a,b){return b[1].pct-a[1].pct;})[0][1].label+'</strong> ('+Object.entries(dimScores).sort(function(a,b){return b[1].pct-a[1].pct;})[0][1].pct+'%) and your biggest opportunity is <strong>'+sorted[0][1].label+'</strong> ('+sorted[0][1].pct+'%).</p><p>A GRI-aligned report is '+(final>=50?'achievable in about 3 months (GRI Essentials) to 5 months (full GRI Core) with the right partner.':'a realistic path: start with a 4–6 week Readiness Report to build the foundation, then a 3–5 month GRI report.')+'</p>';
   var recs=[];
   if (dimScores.environmental.pct<50) recs.push({p:'high',t:'Establish Scope 1 & 2 emissions baseline',d:'Start with a GHG Protocol-aligned emissions inventory. This is the #1 ask from customers and investors — our Supplier Emissions Response delivers it in about 30 days.'});
   if (dimScores.social.pct<50) recs.push({p:'high',t:'Formalize OHS reporting and supply chain due diligence',d:'GRI 403 (Health & Safety) and GRI 408/409 (Labor Standards) are the highest-scrutiny disclosures for manufacturers.'});
@@ -1478,11 +1575,19 @@ function asgRestart() {
         <div class="contact-info">
           <div class="contact-info-item">
             <div class="contact-info-label">What to expect</div>
-            <div class="contact-info-value" style="font-size:15px;color:var(--ink-soft);font-weight:300;line-height:1.75">A 45-minute conversation with a senior Sustaina Partners consultant. We'll review your current ESG position, identify your most pressing gaps, and give you an honest assessment of what a GRI reporting program would look like for your company — no obligation.</div>
+            <div class="contact-info-value" style="font-size:15px;color:var(--ink-soft);font-weight:300;line-height:1.75">A 45-minute conversation with Nate Lewis, founder of Sustaina Partners. We'll review your current ESG position, identify your most pressing gaps, and give you an honest assessment of what a GRI reporting program would look like for your company — no obligation.</div>
           </div>
           <div class="contact-info-item">
             <div class="contact-info-label">Who we work with</div>
             <div class="contact-info-value" style="font-size:15px;color:var(--ink-soft);font-weight:300;line-height:1.75">Mid-market manufacturers and supply chain businesses with $10M–$500M in annual revenue, typically with 50–2,000 employees, across sectors including industrial equipment, food & beverage, chemicals, metals, packaging, and consumer goods.</div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-label">Reach us directly</div>
+            <div class="contact-info-value contact-direct" style="font-size:15px;color:var(--ink-soft);font-weight:300;line-height:1.9">
+              <a href="mailto:info@sustainapartnersgri.com">info@sustainapartnersgri.com</a><br>
+              <a href="tel:+13364579034">336-457-9034</a><br>
+              Based in metro Atlanta, Georgia &middot; serving manufacturers nationwide
+            </div>
           </div>
           <div class="contact-promise">
             <p><strong>Our promise:</strong> We'll tell you the truth about where you stand — even if that means recommending you start smaller than you planned. We'd rather build a relationship on honesty than oversell an engagement you're not ready for.</p>
@@ -1532,11 +1637,11 @@ function asgRestart() {
         <div class="form-success" id="form-success">
           <div class="form-success-check">✓</div>
           <h3>Thank you for <em>reaching out</em></h3>
-          <p>We've received your information and a member of the Sustaina Partners team will be in touch within one business day to schedule your free 45-minute ESG Readiness Conversation.</p>
+          <p>We've received your information and Nate will be in touch within one business day to schedule your free 45-minute ESG Readiness Conversation.</p>
           <div class="form-success-steps">
             <div class="form-success-step"><div class="form-success-num">1</div><div class="form-success-text"><strong style="font-weight:500">We review your submission</strong> — usually within a few hours during business days.</div></div>
             <div class="form-success-step"><div class="form-success-num">2</div><div class="form-success-text"><strong style="font-weight:500">We reach out to schedule</strong> — you'll hear from us by email or phone within one business day.</div></div>
-            <div class="form-success-step"><div class="form-success-num">3</div><div class="form-success-text"><strong style="font-weight:500">Your 45-minute call</strong> — a senior Sustaina Partners consultant walks through your ESG position and gives you an honest assessment of your GRI journey.</div></div>
+            <div class="form-success-step"><div class="form-success-num">3</div><div class="form-success-text"><strong style="font-weight:500">Your 45-minute call</strong> — Nate walks through your ESG position and gives you an honest assessment of your GRI journey.</div></div>
           </div>
           <p style="font-size:13px;color:var(--ink-muted)">In the meantime, feel free to take our free ESG Readiness Assessment above if you haven't already.</p>
         </div>
@@ -1573,6 +1678,12 @@ function asgRestart() {
     <div>
       <div class="footer-logo">Sustaina Partners</div>
       <p class="footer-tagline">Full-service ESG advisory and GRI reporting for mid-market manufacturers. Strategy to report — one team, end to end.</p>
+      <div class="footer-contact">
+        <a href="mailto:info@sustainapartnersgri.com">info@sustainapartnersgri.com</a>
+        <a href="tel:+13364579034">336-457-9034</a>
+        <!-- Add once the company LinkedIn page is live:
+        <a href="https://www.linkedin.com/company/YOUR-PAGE" target="_blank" rel="noopener">LinkedIn</a> -->
+      </div>
     </div>
     <div>
       <div class="footer-col-title">Services</div>
@@ -1589,6 +1700,7 @@ function asgRestart() {
       <div class="footer-col-title">Company</div>
       <ul class="footer-links">
         <li><a href="#about">About Sustaina Partners</a></li>
+        <li><a href="#founder">Our founder</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#pricing">Pricing</a></li>
         <li><a href="#esg-education">Why ESG matters</a></li>
@@ -1608,7 +1720,7 @@ function asgRestart() {
   </div>
   <div class="footer-bottom">
     <p>© 2026 Sustaina Partners. All rights reserved.</p>
-    <p>Built for manufacturers. Anchored in GRI.</p>
+    <p class="footer-legal"><a href="/privacy">Privacy policy</a><a href="/terms">Website terms</a></p>
   </div>
 </footer>
 
