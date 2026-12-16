@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sample report excerpt | Sustaina Partners</title>
+<title>Sample deliverables | Sustaina Partners</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -34,16 +34,77 @@ tr:nth-child(even) td { background:#efebe3; }
 .actions { margin-top:36px; display:flex; gap:14px; flex-wrap:wrap; }
 .btn { background:var(--leaf); color:var(--white); text-decoration:none; padding:11px 22px; border-radius:4px; font-size:14px; font-weight:500; border:none; cursor:pointer; font-family:var(--sans); }
 .btn.light { background:transparent; color:var(--leaf); border:1px solid var(--leaf); }
-@media (max-width:600px) { .kpis { grid-template-columns:1fr; } table { font-size:13px; } }
+@media (max-width:600px) { .kpis { grid-template-columns:1fr; } table { font-size:13px; display:block; overflow-x:auto; } main { padding:40px 16px 64px; } }
 @media print { header, footer, .actions { display:none; } body { background:#fff; } }
+.jump { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:12px; }
+.jump a { font-size:14px; font-weight:500; text-decoration:none; border:1px solid var(--leaf); padding:8px 14px; border-radius:4px; }
+h2.part { font-size:30px; margin-top:52px; padding-top:22px; border-top:2px solid var(--leaf); }
+.part-sub { font-size:15px; margin-bottom:8px; }
+td.num, th.num { text-align:right; white-space:nowrap; }
+tr.sub td { font-weight:600; color:var(--ink); background:#e6e0d4 !important; }
+.small { font-size:13px; color:var(--ink-muted); }
+.qa { background:var(--white); border-left:3px solid var(--leaf); padding:14px 18px; margin:10px 0; }
+.qa .q { font-size:14px; font-weight:600; color:var(--ink); margin-bottom:4px; }
+.qa .a { font-size:14px; color:var(--ink-soft); font-weight:300; }
+@media print { .jump { display:none; } h2.part { page-break-before:always; } }
 </style>
 </head>
 <body>
 <header><a href="/">Sustaina Partners</a></header>
 <main>
-<h1>Sample report excerpt</h1>
-<p class="updated">Meridian Precision Parts LLC &middot; 2025 Sustainability Report &middot; prepared with reference to the GRI Standards</p>
-<div class="notice"><strong>Illustrative sample.</strong> Meridian Precision Parts LLC is a fictional company, and all figures are for demonstration only. This excerpt shows the structure and quality of a report prepared by Sustaina Partners.</div>
+<h1>Sample deliverables</h1>
+<p class="updated">Meridian Precision Parts LLC &middot; reporting year 2025</p>
+<div class="notice"><strong>Illustrative sample.</strong> Meridian Precision Parts LLC is a fictional company, and all figures are for demonstration only. These excerpts show the structure and quality of the work Sustaina Partners delivers.</div>
+<div class="jump"><a href="#ser">Part 1 &middot; Supplier Emissions Response ($7,000)</a><a href="#report">Part 2 &middot; GRI report excerpt</a></div>
+
+<h2 class="part" id="ser">Part 1 &middot; Supplier Emissions Response</h2>
+<p class="part-sub">Delivered in about 30 days for $7,000 (one facility). The client receives a Scope 1 &amp; 2 inventory, a methods memo, the completed customer questionnaire and an energy hot-spot summary.</p>
+
+<h2>1. Emissions inventory summary</h2>
+<table>
+<tr><th>Scope</th><th>Source</th><th>Activity data (2025)</th><th class="num">t CO2e</th></tr>
+<tr><td>Scope 1</td><td>Natural gas: heat-treat furnaces</td><td>30,330 MMBtu</td><td class="num">1,610</td></tr>
+<tr><td>Scope 1</td><td>Natural gas: space heating</td><td>8,860 MMBtu</td><td class="num">470</td></tr>
+<tr><td>Scope 1</td><td>Propane: forklifts</td><td>16,500 gallons</td><td class="num">95</td></tr>
+<tr><td>Scope 1</td><td>Refrigerant top-ups (R-410A)</td><td>17 kg</td><td class="num">36</td></tr>
+<tr><td>Scope 1</td><td>Diesel: emergency generator and yard truck</td><td>1,760 gallons</td><td class="num">18</td></tr>
+<tr class="sub"><td colspan="3">Total Scope 1</td><td class="num">2,229</td></tr>
+<tr><td>Scope 2</td><td>Purchased electricity (location-based)</td><td>10,105 MWh</td><td class="num">3,920</td></tr>
+<tr class="sub"><td colspan="3">Total Scope 1 &amp; 2</td><td class="num">6,149</td></tr>
+</table>
+<p class="small">Heat treating alone accounts for 26% of the plant&rsquo;s Scope 1 &amp; 2 emissions, and electricity for 64%.</p>
+
+<h2>2. Methods memo (excerpt)</h2>
+<table>
+<tr><th>Item</th><th>Approach</th></tr>
+<tr><td>Standard</td><td>GHG Protocol Corporate Accounting and Reporting Standard</td></tr>
+<tr><td>Boundary</td><td>Operational control; one facility in Tennessee</td></tr>
+<tr><td>Period</td><td>January 1 to December 31, 2025 (baseline year)</td></tr>
+<tr><td>Emission factors</td><td>EPA GHG Emission Factors Hub for fuels and refrigerants; EPA eGRID subregion factor for electricity</td></tr>
+<tr><td>Data sources</td><td>12 months of gas and electric bills, propane and diesel delivery tickets, refrigerant service records</td></tr>
+<tr><td>Gaps and estimates</td><td>November gas bill was missing; estimated from the November 2024 bill adjusted for production hours. Effect on the total: under 1%.</td></tr>
+<tr><td>Not included</td><td>Scope 3 (supply chain) emissions; market-based Scope 2, because the plant has no renewable energy contracts</td></tr>
+</table>
+
+<h2>3. Customer questionnaire (sample answers)</h2>
+<div class="qa"><div class="q">Gross Scope 1 emissions for the reporting year (metric tons CO2e)?</div><div class="a">2,229 t CO2e, calculated under the GHG Protocol Corporate Standard using EPA emission factors.</div></div>
+<div class="qa"><div class="q">Scope 2 emissions, location-based and market-based?</div><div class="a">Location-based: 3,920 t CO2e. Market-based: not reported separately; the facility has no renewable energy contracts or certificates, so market-based results would match the location-based figure.</div></div>
+<div class="qa"><div class="q">Have your emissions been verified by a third party?</div><div class="a">Not yet. Emissions were calculated by Sustaina Partners following the GHG Protocol, and a methods memo documenting sources, factors and assumptions is available on request.</div></div>
+<div class="qa"><div class="q">Do you have an emissions reduction target?</div><div class="a">2025 is our baseline year. We are assessing reduction opportunities and expect to set a target during 2026.</div></div>
+<div class="qa"><div class="q">Describe actions taken or planned to reduce emissions.</div><div class="a">We have identified three priority projects: repairing compressed-air leaks, reducing furnace idle time on weekends and retrofitting plant lighting to LED. Together they are estimated to cut emissions by about 570 t CO2e a year (9%).</div></div>
+
+<h2>4. Energy hot-spot summary</h2>
+<table>
+<tr><th>Opportunity</th><th class="num">Est. savings / yr</th><th class="num">t CO2e / yr</th><th>Payback</th></tr>
+<tr><td>Fix compressed-air leaks found in a walk-through</td><td class="num">$33,000</td><td class="num">160</td><td>Under 6 months</td></tr>
+<tr><td>Reduce heat-treat furnace idle time on weekends</td><td class="num">$40,000</td><td class="num">300</td><td>Low cost (scheduling change)</td></tr>
+<tr><td>Retrofit high-bay lighting to LED with sensors</td><td class="num">$23,000</td><td class="num">110</td><td>About 2 years</td></tr>
+<tr class="sub"><td>Total</td><td class="num">$96,000</td><td class="num">570</td><td></td></tr>
+</table>
+<p class="small">Savings are estimates based on 2025 utility rates and should be confirmed by the plant&rsquo;s maintenance team or an energy auditor before investment.</p>
+
+<h2 class="part" id="report">Part 2 &middot; GRI report excerpt</h2>
+<p class="part-sub">From a first sustainability report prepared with reference to the GRI Standards (GRI Essentials, $29,000 for one facility).</p>
 
 <h2>Statement of use</h2>
 <p>Meridian Precision Parts LLC has reported the information cited in this GRI content index for the period January 1 to December 31, 2025, with reference to the GRI Standards.</p>
