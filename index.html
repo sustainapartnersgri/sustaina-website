@@ -4,23 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sustaina Partners — Full-Service ESG Advisory & Reporting</title>
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --ink: #0f1a10;
-    --ink-soft: #3b4f3c;
-    --ink-muted: #6b7e6c;
-    --canvas: #f4f1eb;
-    --canvas-warm: #ede9e0;
-    --canvas-dark: #1a2b1b;
-    --leaf: #2d5a30;
-    --leaf-light: #4a8c4e;
-    --leaf-pale: #c8ddc9;
-    --amber: #c8862a;
-    --amber-pale: #f5e4c3;
-    --white: #fdfcfa;
+    --ink: #0d2340;
+    --ink-soft: #3d4b60;
+    --ink-muted: #6b7587;
+    --canvas: #f4f6f8;
+    --canvas-warm: #e9eef2;
+    --canvas-dark: #0d2340;
+    --leaf: #057a51;
+    --leaf-light: #07a76c;
+    --leaf-pale: #cdeedf;
+    --amber: #057a51;
+    --amber-pale: #e3f5ec;
+    --white: #ffffff;
     --serif: 'DM Serif Display', Georgia, serif;
     --sans: 'DM Sans', system-ui, sans-serif;
   }
@@ -41,11 +43,12 @@
     position: fixed; top: 0; left: 0; right: 0; z-index: 100;
     display: flex; align-items: center; justify-content: space-between;
     padding: 20px 48px;
-    background: rgba(244,241,235,0.92);
+    background: rgba(244,246,248,0.92);
     backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(45,90,48,0.1);
+    border-bottom: 1px solid rgba(13,35,64,0.1);
   }
-  .nav-logo { font-family: var(--serif); font-size: 22px; color: var(--leaf); letter-spacing: -0.02em; }
+  .nav-logo { display: flex; align-items: center; gap: 10px; font-family: var(--sans); font-weight: 700; font-size: 20px; color: var(--ink); letter-spacing: -0.01em; text-decoration: none; }
+  .nav-logo img { height: 32px; width: auto; display: block; }
   .nav-links { display: flex; gap: 36px; list-style: none; }
   .nav-links a { font-size: 14px; font-weight: 400; color: var(--ink-soft); text-decoration: none; letter-spacing: 0.01em; transition: color .2s; }
   .nav-links a:hover { color: var(--leaf); }
@@ -99,7 +102,7 @@
   .hero-bg-text {
     position: absolute; right: -40px; bottom: -60px;
     font-family: var(--serif); font-size: 320px; line-height: 1;
-    color: rgba(45,90,48,0.04); pointer-events: none; user-select: none;
+    color: rgba(13,35,64,0.04); pointer-events: none; user-select: none;
     letter-spacing: -0.05em;
   }
 
@@ -236,7 +239,7 @@
   .pillar-top { padding: 28px; }
   .pillar-top.env { background: var(--leaf); }
   .pillar-top.soc { background: var(--canvas-dark); }
-  .pillar-top.gov { background: var(--amber); }
+  .pillar-top.gov { background: var(--leaf-light); }
   .pillar-letter { font-family: var(--serif); font-size: 64px; color: rgba(255,255,255,0.15); line-height: 1; margin-bottom: 8px; }
   .pillar-name { font-family: var(--serif); font-size: 22px; color: var(--white); margin-bottom: 8px; }
   .pillar-tagline { font-size: 13px; color: rgba(255,255,255,0.65); line-height: 1.6; font-weight: 300; }
@@ -368,7 +371,7 @@
 
 <!-- NAV -->
 <nav>
-  <div class="nav-logo">Sustaina Partners</div>
+  <a class="nav-logo" href="/"><img src="/img/sustaina-mark.png" alt="" width="29" height="32">Sustaina Partners</a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#services">Services</a></li>
@@ -1152,8 +1155,8 @@
 .asg-q-sub { font-size: 13px; color: var(--ink-muted); margin-bottom: 12px; line-height: 1.6; font-weight: 300; }
 .asg-options { display: flex; flex-direction: column; gap: 8px; }
 .asg-option { display: flex; align-items: flex-start; gap: 14px; padding: 13px 16px; background: var(--canvas); border: 1.5px solid var(--canvas-warm); border-radius: 8px; cursor: pointer; transition: all .18s; user-select: none; }
-.asg-option:hover { border-color: var(--leaf-light); background: #f0f7f0; }
-.asg-option.selected { border-color: var(--leaf); background: #edf6ed; }
+.asg-option:hover { border-color: var(--leaf-light); background: #eefaf4; }
+.asg-option.selected { border-color: var(--leaf); background: #e3f5ec; }
 .asg-option input[type=radio] { display: none; }
 .asg-circle { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--canvas-warm); flex-shrink: 0; margin-top: 2px; display: flex; align-items: center; justify-content: center; transition: all .18s; }
 .asg-option.selected .asg-circle { border-color: var(--leaf); background: var(--leaf); }
@@ -1197,7 +1200,7 @@
 .asg-bar-score { font-weight: 500; color: var(--leaf); }
 .asg-bar-track { height: 5px; background: var(--canvas-warm); border-radius: 3px; overflow: hidden; }
 .asg-bar-fill { height: 100%; background: var(--leaf); border-radius: 3px; transition: width 1s cubic-bezier(.4,0,.2,1); }
-.asg-bar-fill.amber { background: var(--amber); }
+.asg-bar-fill.amber { background: #e0a526; }
 .asg-bar-fill.red { background: #c97b6a; }
 .asg-recs { background: var(--white); border-radius: 10px; padding: 26px; border: 1px solid var(--canvas-warm); margin-bottom: 20px; }
 .asg-recs-title { font-family: var(--serif); font-size: 22px; color: var(--ink); margin-bottom: 18px; }
@@ -1205,11 +1208,11 @@
 .asg-rec:last-child { border-bottom: none; padding-bottom: 0; }
 .asg-rec-p { width: 56px; font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 4px 0; border-radius: 4px; text-align: center; flex-shrink: 0; }
 .asg-rec-p.high { background: #fde8e6; color: #c0392b; }
-.asg-rec-p.medium { background: var(--amber-pale); color: #7a4a00; }
-.asg-rec-p.low { background: #e8f5e9; color: #2e7d32; }
+.asg-rec-p.medium { background: #fbefd0; color: #7a4a00; }
+.asg-rec-p.low { background: #e3f5ec; color: #057a51; }
 .asg-rec-title { font-size: 14px; font-weight: 500; color: var(--ink); margin-bottom: 3px; }
 .asg-rec-desc { font-size: 13px; color: var(--ink-muted); line-height: 1.6; font-weight: 300; }
-.asg-cta-card { background: var(--amber-pale); border-radius: 10px; padding: 32px; text-align: center; border: 1px solid #e8cc88; }
+.asg-cta-card { background: var(--amber-pale); border-radius: 10px; padding: 32px; text-align: center; border: 1px solid var(--leaf-pale); }
 .asg-cta-title { font-family: var(--serif); font-size: 24px; color: var(--ink); margin-bottom: 10px; }
 .asg-cta-desc { font-size: 14px; color: var(--ink-soft); margin-bottom: 22px; line-height: 1.7; max-width: 480px; margin-left: auto; margin-right: auto; font-weight: 300; }
 .asg-cta-btn { display: inline-block; background: var(--leaf); color: var(--white); font-size: 15px; font-weight: 500; padding: 13px 32px; border-radius: 6px; text-decoration: none; font-family: var(--sans); transition: background .18s; border: none; cursor: pointer; }
