@@ -47,6 +47,14 @@ tr.sub td { font-weight:600; color:var(--ink); background:#e6e0d4 !important; }
 .qa .q { font-size:14px; font-weight:600; color:var(--ink); margin-bottom:4px; }
 .qa .a { font-size:14px; color:var(--ink-soft); font-weight:300; }
 @media print { .jump { display:none; } h2.part { page-break-before:always; } }
+main { max-width:900px; }
+.jump a.dl { background:var(--leaf); color:var(--white); }
+.pages { display:flex; flex-direction:column; gap:22px; margin:28px 0 36px; }
+.pg { margin:0; scroll-margin-top:16px; }
+.pg img { width:100%; height:auto; display:block; border-radius:4px; box-shadow:0 6px 24px rgba(15,26,16,0.12); background:#fff; }
+.textver { margin-top:12px; border-top:1px solid #e3ded3; padding-top:18px; }
+.textver summary { cursor:pointer; font-size:15px; font-weight:500; color:var(--leaf); }
+@media print { .pages { display:none; } .textver { display:block; } }
 </style>
 </head>
 <body>
@@ -55,9 +63,26 @@ tr.sub td { font-weight:600; color:var(--ink); background:#e6e0d4 !important; }
 <h1>Sample deliverables</h1>
 <p class="updated">Meridian Precision Parts LLC &middot; reporting year 2025</p>
 <div class="notice"><strong>Illustrative sample.</strong> Meridian Precision Parts LLC is a fictional company, and all figures are for demonstration only. These excerpts show the structure and quality of the work Sustaina Partners delivers.</div>
-<div class="jump"><a href="#ser">Part 1 &middot; Supplier Emissions Response ($7,000)</a><a href="#report">Part 2 &middot; GRI report excerpt</a></div>
+<div class="jump"><a class="dl" href="/sample/Sustaina-Partners-Sample-Deliverables.pdf" download>Download the sample report (PDF)</a><a href="#ser">Part 1 &middot; Supplier Emissions Response ($7,000)</a><a href="#report">Part 2 &middot; GRI report excerpt</a></div>
+<div class="pages">
+<figure class="pg"><img src="/sample/page-01.jpg" alt="Cover: Sample Deliverables, Meridian Precision Parts LLC, reporting year 2025" width="1403" height="1815" loading="eager"></figure>
+<figure class="pg"><img src="/sample/page-02.jpg" alt="Contents page" width="1403" height="1815" loading="eager"></figure>
+<figure class="pg" id="ser"><img src="/sample/page-03.jpg" alt="Part 1: Supplier Emissions Response — 6,149 t CO2e, 30 days, $96,000 estimated annual savings" width="1403" height="1815" loading="lazy"></figure>
+<figure class="pg"><img src="/sample/page-04.jpg" alt="Emissions inventory summary table and charts: Scope 1 2,229 t CO2e, Scope 2 3,920 t CO2e" width="1403" height="1815" loading="lazy"></figure>
+<figure class="pg"><img src="/sample/page-05.jpg" alt="Methods memo excerpt" width="1403" height="1815" loading="lazy"></figure>
+<figure class="pg"><img src="/sample/page-06.jpg" alt="Customer questionnaire sample answers" width="1403" height="1815" loading="lazy"></figure>
+<figure class="pg"><img src="/sample/page-07.jpg" alt="Energy hot-spot summary: $96,000 a year in estimated savings, 570 t CO2e" width="1403" height="1815" loading="lazy"></figure>
+<figure class="pg" id="report"><img src="/sample/page-08.jpg" alt="Part 2: GRI report excerpt — statement of use and organization profile" width="1403" height="1815" loading="lazy"></figure>
+<figure class="pg"><img src="/sample/page-09.jpg" alt="2025 at a glance and material topics" width="1403" height="1815" loading="lazy"></figure>
+<figure class="pg"><img src="/sample/page-10.jpg" alt="GRI content index excerpt" width="1403" height="1815" loading="lazy"></figure>
+<figure class="pg"><img src="/sample/page-11.jpg" alt="Sample disclosures and next step" width="1403" height="1815" loading="lazy"></figure>
+</div>
 
-<h2 class="part" id="ser">Part 1 &middot; Supplier Emissions Response</h2>
+<details class="textver">
+<summary>Read the text version</summary>
+
+
+<h2 class="part">Part 1 &middot; Supplier Emissions Response</h2>
 <p class="part-sub">Delivered in about 30 days for $7,000 (one facility). The client receives a Scope 1 &amp; 2 inventory, a methods memo, the completed customer questionnaire and an energy hot-spot summary.</p>
 
 <h2>1. Emissions inventory summary</h2>
@@ -103,7 +128,7 @@ tr.sub td { font-weight:600; color:var(--ink); background:#e6e0d4 !important; }
 </table>
 <p class="small">Savings are estimates based on 2025 utility rates and should be confirmed by the plant&rsquo;s maintenance team or an energy auditor before investment.</p>
 
-<h2 class="part" id="report">Part 2 &middot; GRI report excerpt</h2>
+<h2 class="part">Part 2 &middot; GRI report excerpt</h2>
 <p class="part-sub">From a first sustainability report prepared with reference to the GRI Standards (GRI Essentials, $29,000 for one facility).</p>
 
 <h2>Statement of use</h2>
@@ -151,8 +176,11 @@ tr.sub td { font-weight:600; color:var(--ink); background:#e6e0d4 !important; }
 <h2>Sample disclosure: 403-9 Work-related injuries</h2>
 <p>Meridian recorded a total recordable incident rate of 1.86 per 200,000 hours worked in 2025, with no fatalities or high-consequence injuries. The most common injuries were hand lacerations during part handling. In response, the plant introduced cut-resistant gloves at all machining cells and added a monthly safety walk led by the plant manager.</p>
 
+
+</details>
+
 <div class="actions">
-<button class="btn" onclick="window.print()">Print or save as PDF</button>
+<a class="btn" href="/sample/Sustaina-Partners-Sample-Deliverables.pdf" download>Download the sample report (PDF)</a>
 <a class="btn light" href="/#case-study">See how this engagement ran</a>
 <a class="btn light" href="/#contact">Start a conversation</a>
 </div>
