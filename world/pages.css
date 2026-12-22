@@ -1,0 +1,63 @@
+@font-face{font-family:'Montserrat';font-weight:600;font-display:swap;src:url(/world/montserrat-600.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-weight:700;font-display:swap;src:url(/world/montserrat-700.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url(/world/inter-400.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:500;font-display:swap;src:url(/world/inter-500.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url(/world/inter-600.woff2) format('woff2')}
+/* Shared look for every page except the homepage. Loaded after each page's own styles. */
+html:root { --ink: #0d2340; --canvas: #f4f8f1; --canvas-dark: #0b2f29; --line: #d6e4d2; --leaf-pale: #e3eedf; --cream: #e3eedf; --mint: #a9e58f; --serif: 'Montserrat', 'Segoe UI', sans-serif; --sans: 'Inter', system-ui, sans-serif; }
+html body { line-height: 1.65; }
+html :focus-visible { outline: 3px solid #07a76c; outline-offset: 3px; }
+html h1, html h2, html .price, html .kpis b, html .logo { font-weight: 700; letter-spacing: -.025em; text-wrap: balance; }
+html h1 em { font-style: normal; color: inherit; }
+html p, html li, html td, html .card p, html .corridors p, html .next-text, html .qa .a { font-weight: 400; }
+
+/* Top bar */
+.site-nav { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 14px 48px; background: #092823; border: 0; }
+.site-nav .brand { display: flex; align-items: center; gap: 10px; color: #fff; font: 700 18px var(--serif); letter-spacing: -.01em; text-decoration: none; }
+.site-nav .links { display: flex; align-items: center; gap: 28px; }
+.site-nav .links a { color: rgba(255,255,255,.85); font-size: 15px; text-decoration: none; }
+.site-nav .links a:hover { color: var(--mint); }
+.site-nav .links a.go { background: #057a51; color: #fff; font-weight: 500; font-size: 14px; padding: 10px 20px; border-radius: 4px; }
+.site-nav :focus-visible { outline-color: var(--mint); }
+
+.site-nav .brand, .site-nav .links a { white-space: nowrap; }
+html .thanks .check-circle { color: #fff; }
+html .site-nav nav.links { padding: 0; border: 0; background: none; }
+
+/* Ridge banner on text pages */
+.ridge-band { height: clamp(150px, 19vw, 270px); background: url(/world/ridge.webp) center top/max(100%, 900px) auto no-repeat, linear-gradient(#0a4350, #125f69 45%, #4e9f98); background-position: center 46px, 0 0; }
+
+/* Atlanta landing page */
+html .hero { background: url(/world/ridge.webp) center bottom/max(100%, 1200px) auto no-repeat, linear-gradient(#0a4350, #125f69 48%, #4e9f98 78%); background-position: center calc(100% + 11vw), 0 0; padding: 88px 48px clamp(200px, 27vw, 400px); }
+html .hero h1 { font-size: clamp(32px, 3.9vw, 50px); }
+html .eyebrow { font-size: 15px; letter-spacing: 0; text-transform: none; font-weight: 500; color: var(--mint); }
+html .hero .lead { font-weight: 400; color: #fff; }
+html .hero p.sub { font-weight: 400; color: #e2efe6; }
+html .hero .btn { background: var(--mint); color: #10301a; }
+html .hero .btn.ghost { background: rgba(9,44,40,.8); color: #fff; border-color: rgba(255,255,255,.45); }
+html .cta { background: linear-gradient(rgba(6,34,26,.62), rgba(6,34,26,.55)), #0b2f29 url(/world/forest.webp) center/cover; color: #fff; padding: 110px 48px; }
+html .cta p { color: #e2efe6; }
+html .cta p a { color: var(--mint); }
+html .cta .btn { background: var(--mint); color: #10301a; }
+html .cta .btn.ghost { background: rgba(9,44,40,.8); color: #fff; border-color: rgba(255,255,255,.45); }
+
+html footer { background: #0b2f29; color: #c8dace; }
+html footer a { color: #fff; }
+
+/* Thank-you page */
+html body.thanks { background: linear-gradient(rgba(6,34,26,.45), rgba(6,34,26,.45)), #0b2f29 url(/world/forest.webp) center/cover fixed; }
+html .thanks .card { background: #fff; border-radius: 8px; box-shadow: none; }
+html .thanks .eyebrow { color: #057a51; }
+html .thanks p { color: #3d4b60; }
+html .thanks .what-next-title { font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--ink); }
+html .thanks > .logo { color: #fff; justify-content: center; }
+
+@media (max-width: 900px) {
+  .site-nav { padding: 12px 20px; }
+  .site-nav .links a:not(.go) { display: none; }
+  html .hero { padding: 56px 20px 210px; background-position: center bottom, 0 0; background-size: auto 190px, auto; }
+  html .cta { padding: 80px 20px; }
+  html .thanks .card { padding: 40px 24px; }
+}
+@media (max-width: 420px) { .site-nav { gap: 12px; } .site-nav .brand { font-size: 15px; gap: 8px; } .site-nav .links a.go { padding: 9px 12px; font-size: 13px; } }
+@media print { .site-nav, .ridge-band { display: none; } }

@@ -749,7 +749,7 @@
       </div>
 
       <div class="price-card featured">
-        <div class="price-badge popular">&#9733; Most Popular</div>
+        <div class="price-badge popular">Best for a first report</div>
         <div class="price-name">GRI Essentials</div>
         <div class="price-amount">$29K</div>
         <div class="price-period">One facility &middot; +$4.5K each additional facility &middot; ~12 weeks</div>
@@ -1482,9 +1482,9 @@
       </div>
       <div class="asg-cta-card">
         <div class="asg-cta-title">Ready to take the next step?</div>
-        <div class="asg-cta-desc">Schedule a free 45-minute ESG Readiness Conversation with Nate Lewis, founder of Sustaina Partners. We'll walk through your results and give you an honest assessment of what your GRI journey looks like — no obligation.</div>
+        <div class="asg-cta-desc">Schedule a free 30-minute ESG Readiness Conversation with Nate Lewis, founder of Sustaina Partners. We'll walk through your results and give you an honest assessment of what your GRI journey looks like — no obligation.</div>
         <button class="asg-cta-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Schedule My Free Readiness Call →</button>
-        <div class="asg-cta-sub">No sales pressure. Nate himself, 45 minutes, your results as the agenda.</div>
+        <div class="asg-cta-sub">No sales pressure. Nate himself, 30 minutes, your results as the agenda.</div>
       </div>
       <button class="asg-restart" onclick="asgRestart()">← Start over</button>
     </div>
@@ -1572,7 +1572,7 @@ function asgShowResults() {
   if (dimScores.governance.pct<50) recs.push({p:'high',t:'Establish ESG governance structure',d:'Assign C-suite ownership of ESG and develop a board reporting cadence. Without governance, ESG programs stall.'});
   if (dimScores.reporting.pct<50) recs.push({p:'high',t:'Build your ESG data collection infrastructure',d:'Consistent data collection across all facilities is the most time-consuming part of GRI reporting. Start now.'});
   if (dimScores.environmental.pct>=50) recs.push({p:'medium',t:'Expand to Scope 3 supply chain emissions',d:'Map your top Scope 3 categories — particularly purchased goods and logistics — to complete your emissions picture.'});
-  recs.push({p:'low',t:'Schedule your free Sustaina Partners readiness call',d:'A 45-minute conversation will give you a precise scope, timeline, and investment estimate for your GRI report.'});
+  recs.push({p:'low',t:'Schedule your free Sustaina Partners readiness call',d:'A 30-minute conversation will give you a precise scope, timeline, and investment estimate for your GRI report.'});
   document.getElementById('asg-rec-list').innerHTML = recs.map(function(r){ return '<div class="asg-rec"><div class="asg-rec-p '+r.p+'">'+(r.p==='high'?'Urgent':r.p==='medium'?'Important':'Next step')+'</div><div><div class="asg-rec-title">'+r.t+'</div><div class="asg-rec-desc">'+r.d+'</div></div></div>'; }).join('');
   asgSubmitResults(final, tier, dimScores, recs.filter(function(r){return r.p==='high';}).map(function(r){return r.t;}));
   document.getElementById('assessment').scrollIntoView({behavior:'smooth'});
@@ -1684,7 +1684,7 @@ function asgRestart() {
         <div class="contact-info">
           <div class="contact-info-item">
             <div class="contact-info-label">What to expect</div>
-            <div class="contact-info-value" style="font-size:15px;color:var(--ink-soft);font-weight: 400;line-height:1.75">A 45-minute conversation with Nate Lewis, founder of Sustaina Partners. We'll review your current ESG position, identify your most pressing gaps, and give you an honest assessment of what a GRI reporting program would look like for your company — no obligation.</div>
+            <div class="contact-info-value" style="font-size:15px;color:var(--ink-soft);font-weight: 400;line-height:1.75">A 30-minute conversation with Nate Lewis, founder of Sustaina Partners. We'll review your current ESG position, identify your most pressing gaps, and give you an honest assessment of what a GRI reporting program would look like for your company — no obligation.</div>
           </div>
           <div class="contact-info-item">
             <div class="contact-info-label">Who we work with</div>
@@ -1746,11 +1746,11 @@ function asgRestart() {
         <div class="form-success" id="form-success">
           <div class="form-success-check">✓</div>
           <h3>Thank you for <em>reaching out</em></h3>
-          <p>We've received your information and Nate will be in touch within one business day to schedule your free 45-minute ESG Readiness Conversation.</p>
+          <p>We've received your information and Nate will be in touch within one business day to schedule your free 30-minute ESG Readiness Conversation.</p>
           <div class="form-success-steps">
             <div class="form-success-step"><div class="form-success-num">1</div><div class="form-success-text"><strong style="font-weight:500">We review your submission</strong> — usually within a few hours during business days.</div></div>
             <div class="form-success-step"><div class="form-success-num">2</div><div class="form-success-text"><strong style="font-weight:500">We reach out to schedule</strong> — you'll hear from us by email or phone within one business day.</div></div>
-            <div class="form-success-step"><div class="form-success-num">3</div><div class="form-success-text"><strong style="font-weight:500">Your 45-minute call</strong> — Nate walks through your ESG position and gives you an honest assessment of your GRI journey.</div></div>
+            <div class="form-success-step"><div class="form-success-num">3</div><div class="form-success-text"><strong style="font-weight:500">Your 30-minute call</strong> — Nate walks through your ESG position and gives you an honest assessment of your GRI journey.</div></div>
           </div>
           <p style="font-size:13px;color:var(--ink-muted)">In the meantime, feel free to take our free ESG Readiness Assessment above if you haven't already.</p>
         </div>
