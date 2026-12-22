@@ -1,4 +1,4 @@
-/* Sustaina globe: a lit Earth drawn in WebGL, with request routes into Georgia on a 2D layer. No libraries. */
+/* Sustaina globe: a sunlit Earth with drifting clouds drawn in WebGL, with request routes into Georgia on a 2D layer. No libraries. */
 (function () {
   var stage = document.getElementById('stage'), glc = document.getElementById('globe-gl'), arc = document.getElementById('globe-arcs');
   var world = document.getElementById('world');
@@ -13,7 +13,7 @@
   };
   FROM.all = [FROM.eu[0], FROM.ww[0], FROM.ww[1], FROM.ww[3], FROM.ca[0], FROM.eu[3]];
   var VIEW = { all: [-50, 26, 1], eu: [-38, 42, 1.12], ca: [-101, 34, 1.4], jp: [-160, 50, 1], ww: [-46, 10, .95] };
-  var sun = [.66, .62, -.42], mode = 'all', cur = VIEW.all.slice(), drag = [0, 0], W, H, D, t0 = performance.now(), born = t0, gl, U = {}, loaded = 0, visible = true;
+  var sun = [.42, .50, .757], mode = 'all', cur = VIEW.all.slice(), drag = [0, 0], W, H, D, t0 = performance.now(), born = t0, gl, U = {}, loaded = 0, visible = true;
 
   function shader(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
   function initGL() {
@@ -22,28 +22,32 @@
     var p = gl.createProgram();
     gl.attachShader(p, shader(gl.VERTEX_SHADER, 'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));
     gl.attachShader(p, shader(gl.FRAGMENT_SHADER, [
-      'precision highp float;uniform vec2 c;uniform float r;uniform vec2 v;uniform vec3 s;uniform sampler2D n,d;',
+      'precision highp float;uniform vec2 c;uniform float r;uniform vec2 v;uniform vec3 s;uniform sampler2D n,d,m;uniform float t;',
       'void main(){vec2 q=(gl_FragCoord.xy-c)/r;float l=length(q);',
       'float sunSide=.5+.5*dot(normalize(vec3(q,.0001)),s);',
-      'if(l>1.){float g=exp(-(l-1.)*13.)*(.12+.88*pow(sunSide,2.2));vec3 k=mix(vec3(.10,.55,.52),vec3(.42,.74,1.),sunSide)*g*.8;gl_FragColor=vec4(k,max(k.r,max(k.g,k.b)));return;}',
+      'if(l>1.){float g=exp(-(l-1.)*15.)*(.25+.75*sunSide);vec3 k=mix(vec3(.30,.70,.78),vec3(.78,.93,1.),sunSide)*g*.75;gl_FragColor=vec4(k,max(k.r,max(k.g,k.b)));return;}',
       'vec3 N=vec3(q,sqrt(1.-l*l));',
       'float cy=cos(v.y),sy=sin(v.y);vec3 w=vec3(N.x,N.y*cy+N.z*sy,N.z*cy-N.y*sy);',
       'float lat=asin(clamp(w.y,-1.,1.)),lon=atan(w.x,w.z)+v.x;',
       'vec2 uv=vec2(fract(lon/6.2831853+.5),.5-lat/3.14159265);',
       'vec3 night=texture2D(n,uv).rgb,day=texture2D(d,uv).rgb;',
-      'float L=dot(N,s),k=smoothstep(-.12,.34,L);',
-      'float lum=smoothstep(.12,.6,night.r);',
-      'vec3 dark=day*vec3(.10,.19,.30)+vec3(.004,.014,.03)+lum*vec3(1.,.80,.48)*1.9;',
-      'vec3 col=mix(dark,day*(.35+1.15*max(L,0.)),k);',
-      'float rim=pow(1.-N.z,3.2);col+=rim*mix(vec3(.03,.24,.25),vec3(.35,.66,1.),sunSide*sunSide)*(.35+.85*sunSide);',
-      'float e=smoothstep(1.,1.-2./r,l);gl_FragColor=vec4(col*e+(1.-e)*vec3(.1,.3,.4),1.);}'].join('\n')));
+      'float cl=texture2D(m,vec2(uv.x+t,uv.y)).r,sh=texture2D(m,vec2(uv.x+t-.0035,uv.y+.0035)).r;',
+      'float L=dot(N,s),k=smoothstep(-.18,.3,L);',
+      'day=pow(day,vec3(.80))*vec3(.98,1.08,.98);float gr=dot(day,vec3(.3,.59,.11));day=max(mix(vec3(gr),day,.95),0.);',
+      'float sea=smoothstep(.0,.16,day.b-day.r);day=mix(day,day*.85+vec3(.0,.05,.075),sea);',
+      'vec3 lit=day*(1.-.45*sh)*(.38+.82*max(L,0.));lit+=sea*(1.-cl)*pow(max(dot(reflect(-s,N),vec3(0.,0.,1.)),0.),22.)*.35;',
+      'lit=mix(lit,vec3(1.)*(.5+.55*max(L,0.)),cl*.86);',
+      'vec3 dark=day*vec3(.12,.24,.30)+smoothstep(.12,.6,night.r)*vec3(1.,.80,.48)*1.4*(1.-cl);',
+      'vec3 col=mix(dark,lit,k);',
+      'float rim=pow(1.-N.z,2.6);col=mix(col,vec3(.66,.88,.98)*(.35+.75*max(L,0.)),rim*.8);',
+      'float e=smoothstep(1.,1.-2./r,l);gl_FragColor=vec4(col*e+(1.-e)*vec3(.45,.72,.78),1.);}'].join('\n')));
     gl.linkProgram(p); gl.useProgram(p);
     gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
     gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
     gl.enableVertexAttribArray(0); gl.bindAttribLocation(p, 0, 'a'); gl.vertexAttribPointer(gl.getAttribLocation(p, 'a'), 2, gl.FLOAT, false, 0, 0);
-    ['c', 'r', 'v', 's', 'n', 'd'].forEach(function (k) { U[k] = gl.getUniformLocation(p, k); });
-    gl.uniform1i(U.n, 0); gl.uniform1i(U.d, 1);
-    ['/world/night.webp', '/world/day.webp'].forEach(function (src, i) {
+    ['c', 'r', 'v', 's', 'n', 'd', 'm', 't'].forEach(function (k) { U[k] = gl.getUniformLocation(p, k); });
+    gl.uniform1i(U.n, 0); gl.uniform1i(U.d, 1); gl.uniform1i(U.m, 2);
+    ['/world/night.webp', '/world/day.webp', '/world/clouds.webp'].forEach(function (src, i) {
       var im = new Image();
       im.onload = function () {
         gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
@@ -53,7 +57,7 @@
         gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT);
         gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
         gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
-        if (++loaded === 2) { glc.classList.add('ready'); born = performance.now(); if (still) draw(born); }
+        if (++loaded === 3) { glc.classList.add('ready'); born = performance.now(); if (still) draw(born); }
       };
       im.src = src;
     });
@@ -66,7 +70,7 @@
   function geo() {
     var phone = W <= 900;
     var r = phone ? Math.min(W * .47, H * .27) : Math.min(H * .43, W * .29);
-    return phone ? { x: W / 2, y: mode === 'all' ? H * .8 : H * .3, r: r * (mode === 'all' ? 1 : Math.min(cur[2], 1.1)) }
+    return phone ? { x: W / 2, y: mode === 'all' ? H * .775 : H * .3, r: r * (mode === 'all' ? 1 : Math.min(cur[2], 1.1)) }
                  : { x: W * .735, y: H * .53, r: r * cur[2] };
   }
   function vec(lon, lat) { var a = lon * R, b = lat * R; return [Math.cos(b) * Math.sin(a), Math.sin(b), Math.cos(b) * Math.cos(a)]; }
@@ -88,27 +92,27 @@
 
   function draw(now) {
     var g = geo(), x = arc.getContext('2d'), age = (now - born) / 1000;
-    if (gl && loaded === 2) {
+    if (gl && loaded === 3) {
       gl.viewport(0, 0, glc.width, glc.height); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
       gl.uniform2f(U.c, g.x * D, (H - g.y) * D); gl.uniform1f(U.r, g.r * D); gl.uniform2f(U.v, cur[0] * R, cur[1] * R);
-      gl.uniform3f(U.s, sun[0], sun[1], sun[2]); gl.drawArrays(gl.TRIANGLES, 0, 3);
+      gl.uniform1f(U.t, still ? 0 : (now - t0) / 1.5e6); gl.uniform3f(U.s, sun[0], sun[1], sun[2]); gl.drawArrays(gl.TRIANGLES, 0, 3);
     }
     x.setTransform(D, 0, 0, D, 0, 0); x.clearRect(0, 0, W, H);
-    if (gl && loaded < 2) return;
+    if (gl && loaded < 3) return;
     x.lineCap = 'round'; x.font = '500 13px Inter, system-ui, sans-serif'; x.textBaseline = 'middle';
     FROM[mode].forEach(function (f, i) {
       var P = f.pts.map(function (p) { return project(p, g); }), n = P.length - 1;
       var grow = still ? 1 : Math.max(0, Math.min(1, (age - i * .18) / 1.3)), end = Math.floor(n * grow);
       for (var j = 0; j < end; j++) if (P[j].front && P[j + 1].front) {
-        x.strokeStyle = 'rgba(79,224,166,' + (.25 + .6 * j / n) + ')'; x.lineWidth = 1.5;
+        x.strokeStyle = 'rgba(255,240,186,' + (.45 + .5 * j / n) + ')'; x.lineWidth = 2;
         x.beginPath(); x.moveTo(P[j].x, P[j].y); x.lineTo(P[j + 1].x, P[j + 1].y); x.stroke();
       }
       if (!still && grow === 1) {
         var m = P[Math.floor(((now / 4200 + i * .37) % 1) * n)];
-        if (m.front) { x.fillStyle = '#eafff6'; x.beginPath(); x.arc(m.x, m.y, 2.6, 0, 7); x.fill(); }
+        if (m.front) { x.fillStyle = '#ffffff'; x.beginPath(); x.arc(m.x, m.y, 2.6, 0, 7); x.fill(); }
       }
       if (P[0].z > .06 && grow > 0) {
-        x.fillStyle = '#4fe0a6'; x.beginPath(); x.arc(P[0].x, P[0].y, 3, 0, 7); x.fill();
+        x.fillStyle = '#fff0ba'; x.beginPath(); x.arc(P[0].x, P[0].y, 3, 0, 7); x.fill();
         if (mode !== 'all') label(x, f.name, P[0].x, P[0].y, i);
       }
     });
@@ -122,7 +126,7 @@
   function label(x, s, px, py, i, big) {
     var left = i % 2 === 1 && !big ? false : !big, w = x.measureText(s).width;
     var lx = big ? px - w / 2 : left ? px + 9 : px - w - 9, ly = big ? py + 18 : py - 3;
-    x.lineWidth = 4; x.strokeStyle = 'rgba(5,15,31,.85)'; x.lineJoin = 'round'; x.strokeText(s, lx, ly);
+    x.lineWidth = 4; x.strokeStyle = 'rgba(4,34,32,.8)'; x.lineJoin = 'round'; x.strokeText(s, lx, ly);
     x.fillStyle = '#fff'; x.fillText(s, lx, ly);
   }
   function target(now) {
@@ -146,7 +150,7 @@
     });
     go(picked);
   });
-  function scrolled() { var on = world.getBoundingClientRect().top < innerHeight * .5; if (on !== inWorld) { inWorld = on; go(on ? picked : 'all'); } }
+  function scrolled() { var on = world.getBoundingClientRect().top < innerHeight * .5; if (on !== inWorld) { inWorld = on; stage.classList.toggle('in-world', on); go(on ? picked : 'all'); } }
   addEventListener('scroll', scrolled, { passive: true });
   new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }).observe(stage);
 
