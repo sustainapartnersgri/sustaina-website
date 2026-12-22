@@ -14,7 +14,6 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Sustaina Partners", "url": "https://sustainapartnersgri.com/", "logo": "https://sustainapartnersgri.com/img/sustaina-logo.png", "image": "https://sustainapartnersgri.com/img/sustaina-logo.png", "description": "ESG advisory and GRI sustainability reporting for manufacturers, led by U.S. Air Force veteran Nate Lewis.", "email": "info@sustainapartnersgri.com", "telephone": "+1-336-457-9034", "founder": {"@type": "Person", "name": "Nathaniel Lewis"}, "areaServed": [{"@type": "City", "name": "Atlanta, GA"}, {"@type": "City", "name": "Marietta, GA"}, {"@type": "City", "name": "Alpharetta, GA"}, {"@type": "City", "name": "Norcross, GA"}, {"@type": "City", "name": "Duluth, GA"}, {"@type": "City", "name": "Kennesaw, GA"}, {"@type": "City", "name": "Peachtree City, GA"}, {"@type": "City", "name": "Gainesville, GA"}, {"@type": "City", "name": "Macon, GA"}, {"@type": "City", "name": "Savannah, GA"}, {"@type": "State", "name": "Georgia"}], "priceRange": "$7,000–$51,000"}</script>
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -31,8 +30,8 @@
     --amber: #057a51;
     --amber-pale: #e3f5ec;
     --white: #ffffff;
-    --serif: 'DM Serif Display', Georgia, serif;
-    --sans: 'DM Sans', system-ui, sans-serif;
+    --serif: 'Montserrat', 'Segoe UI', sans-serif;
+    --sans: 'Inter', system-ui, sans-serif;
   }
 
   html { scroll-behavior: smooth; }
@@ -43,7 +42,7 @@
     color: var(--ink);
     font-size: 16px;
     line-height: 1.7;
-    font-weight: 300;
+    font-weight: 400;
   }
 
   /* NAV */
@@ -91,7 +90,7 @@
     margin-bottom: 28px;
   }
   .hero-h1 em { font-style: italic; color: var(--leaf); }
-  .hero-p { font-size: 18px; line-height: 1.75; color: var(--ink-soft); max-width: 520px; margin-bottom: 44px; font-weight: 300; }
+  .hero-p { font-size: 18px; line-height: 1.75; color: var(--ink-soft); max-width: 520px; margin-bottom: 44px; font-weight: 400; }
   .hero-actions { display: flex; gap: 16px; align-items: center; }
   .btn-primary { font-size: 15px; font-weight: 500; padding: 14px 32px; background: var(--leaf); color: var(--white); border-radius: 4px; text-decoration: none; transition: background .2s; }
   .btn-primary:hover { background: var(--leaf-light); }
@@ -106,7 +105,7 @@
   .hero-stat { border-bottom: 1px solid rgba(255,255,255,0.08); padding: 16px 0; }
   .hero-stat:last-child { border-bottom: none; padding-bottom: 0; }
   .hero-stat-num { font-family: var(--serif); font-size: 36px; color: var(--white); line-height: 1; }
-  .hero-stat-desc { font-size: 13px; color: rgba(255,255,255,0.55); margin-top: 4px; font-weight: 300; }
+  .hero-stat-desc { font-size: 13px; color: rgba(255,255,255,0.55); margin-top: 4px; font-weight: 400; }
   .hero-bg-text {
     position: absolute; right: -40px; bottom: -60px;
     font-family: var(--serif); font-size: 320px; line-height: 1;
@@ -125,7 +124,7 @@
   }
   .intro-band-quote em { font-style: italic; color: var(--leaf-pale); }
   .intro-band-right { flex-shrink: 0; width: 280px; }
-  .intro-band-right p { font-size: 14px; color: rgba(255,255,255,0.7); line-height: 1.7; font-weight: 300; }
+  .intro-band-right p { font-size: 14px; color: rgba(255,255,255,0.7); line-height: 1.7; font-weight: 400; }
 
   /* ABOUT */
   #about { background: var(--white); }
@@ -134,13 +133,13 @@
   .section-eyebrow::before { content: ''; width: 20px; height: 1px; background: var(--amber); }
   .section-h2 { font-family: var(--serif); font-size: clamp(32px, 3.5vw, 48px); line-height: 1.12; letter-spacing: -0.02em; margin-bottom: 24px; color: var(--ink); }
   .section-h2 em { font-style: italic; color: var(--leaf); }
-  .section-p { font-size: 16px; line-height: 1.8; color: var(--ink-soft); font-weight: 300; margin-bottom: 20px; }
+  .section-p { font-size: 16px; line-height: 1.8; color: var(--ink-soft); font-weight: 400; margin-bottom: 20px; }
   .about-pillars { margin-top: 40px; }
   .pillar { border-top: 1px solid var(--leaf-pale); padding: 20px 0; }
   .pillar:last-child { border-bottom: 1px solid var(--leaf-pale); }
   .pillar-num { font-size: 11px; font-weight: 500; letter-spacing: .08em; color: var(--ink-muted); margin-bottom: 6px; }
   .pillar-title { font-family: var(--serif); font-size: 20px; color: var(--ink); margin-bottom: 6px; }
-  .pillar-desc { font-size: 14px; color: var(--ink-soft); line-height: 1.7; font-weight: 300; }
+  .pillar-desc { font-size: 14px; color: var(--ink-soft); line-height: 1.7; font-weight: 400; }
   .about-right { padding-top: 48px; }
   .about-values { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
   .value-card { background: var(--canvas-warm); padding: 28px; }
@@ -148,12 +147,12 @@
   .value-card:first-child .value-title { color: var(--white); }
   .value-card:first-child .value-desc { color: rgba(255,255,255,0.7); }
   .value-title { font-family: var(--serif); font-size: 20px; color: var(--ink); margin-bottom: 8px; }
-  .value-desc { font-size: 13px; color: var(--ink-soft); line-height: 1.7; font-weight: 300; }
+  .value-desc { font-size: 13px; color: var(--ink-soft); line-height: 1.7; font-weight: 400; }
 
   /* SERVICES */
   #services { background: var(--canvas); }
   .services-header { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; margin-bottom: 64px; align-items: end; }
-  .services-intro { font-size: 16px; line-height: 1.8; color: var(--ink-soft); font-weight: 300; }
+  .services-intro { font-size: 16px; line-height: 1.8; color: var(--ink-soft); font-weight: 400; }
   .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
   .service-card {
     background: var(--white); padding: 36px 32px;
@@ -166,7 +165,7 @@
   .service-card:hover .service-num { color: rgba(255,255,255,0.2); }
   .service-num { font-family: var(--serif); font-size: 48px; color: var(--leaf-pale); line-height: 1; margin-bottom: 20px; transition: color .2s; }
   .service-title { font-family: var(--serif); font-size: 22px; color: var(--ink); margin-bottom: 12px; transition: color .2s; }
-  .service-desc { font-size: 14px; color: var(--ink-soft); line-height: 1.75; font-weight: 300; margin-bottom: 20px; transition: color .2s; }
+  .service-desc { font-size: 14px; color: var(--ink-soft); line-height: 1.75; font-weight: 400; margin-bottom: 20px; transition: color .2s; }
   .service-price-note { margin-top: 14px; font-size: 12px; line-height: 1.5; color: var(--leaf); font-weight: 500; }
   .service-featured .service-price-note { color: rgba(255,255,255,0.82); }
   .service-tags { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -193,7 +192,7 @@
   .process-step-num { font-family: var(--serif); font-size: 42px; color: rgba(255,255,255,0.15); line-height: 1; }
   .process-step-title { font-family: var(--serif); font-size: 22px; color: var(--white); margin-bottom: 4px; }
   .process-step-timing { font-size: 12px; color: var(--leaf-pale); font-weight: 500; }
-  .process-step-desc { font-size: 14px; color: rgba(255,255,255,0.55); line-height: 1.75; font-weight: 300; }
+  .process-step-desc { font-size: 14px; color: rgba(255,255,255,0.55); line-height: 1.75; font-weight: 400; }
 
   /* GRI */
   .gri-band { background: var(--amber-pale); padding: 80px 48px; }
@@ -202,7 +201,7 @@
   .gri-item { background: var(--white); padding: 16px 20px; border-radius: 4px; }
   .gri-code { font-size: 11px; font-weight: 500; color: var(--amber); letter-spacing: .06em; margin-bottom: 4px; }
   .gri-name { font-size: 14px; color: var(--ink); font-weight: 400; }
-  .gri-right p { font-size: 16px; line-height: 1.8; color: var(--ink-soft); font-weight: 300; margin-bottom: 16px; }
+  .gri-right p { font-size: 16px; line-height: 1.8; color: var(--ink-soft); font-weight: 400; margin-bottom: 16px; }
 
   /* CONTACT */
   #contact { background: var(--white); }
@@ -212,7 +211,7 @@
   .form-group { display: flex; flex-direction: column; gap: 6px; }
   .form-group label { font-size: 12px; font-weight: 500; letter-spacing: .04em; color: var(--ink-soft); }
   .form-group input, .form-group select, .form-group textarea {
-    font-family: var(--sans); font-size: 15px; font-weight: 300;
+    font-family: var(--sans); font-size: 15px; font-weight: 400;
     padding: 12px 16px; border: 1px solid var(--leaf-pale);
     border-radius: 4px; background: var(--canvas);
     color: var(--ink); outline: none; transition: border-color .2s;
@@ -226,20 +225,20 @@
   .contact-info-label { font-size: 11px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 8px; }
   .contact-info-value { font-size: 16px; color: var(--ink); }
   .contact-promise { margin-top: 48px; background: var(--canvas-warm); padding: 28px; border-radius: 4px; border-left: 3px solid var(--leaf); }
-  .contact-promise p { font-size: 14px; color: var(--ink-soft); line-height: 1.75; font-weight: 300; }
+  .contact-promise p { font-size: 14px; color: var(--ink-soft); line-height: 1.75; font-weight: 400; }
   .contact-promise strong { font-weight: 500; color: var(--ink); }
 
   /* FOOTER */
   /* ESG EDUCATION */
   #esg-education { background: var(--canvas); padding: 100px 48px; }
   .edu-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: end; margin-bottom: 64px; }
-  .edu-intro-right p { font-size: 16px; line-height: 1.8; color: var(--ink-soft); font-weight: 300; }
+  .edu-intro-right p { font-size: 16px; line-height: 1.8; color: var(--ink-soft); font-weight: 400; }
   .benefits-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2px; margin-bottom: 64px; }
   .benefit-card { background: var(--white); padding: 36px 30px; transition: background .2s; }
   .benefit-card:hover { background: var(--canvas-warm); }
   .benefit-icon { font-family: var(--serif); font-size: 30px; color: var(--leaf-pale); line-height: 1; margin-bottom: 16px; }
   .benefit-title { font-family: var(--serif); font-size: 20px; color: var(--ink); margin-bottom: 12px; line-height: 1.2; }
-  .benefit-desc { font-size: 14px; color: var(--ink-soft); line-height: 1.8; font-weight: 300; }
+  .benefit-desc { font-size: 14px; color: var(--ink-soft); line-height: 1.8; font-weight: 400; }
   .esg-pillars { margin-bottom: 64px; }
   .pillars-header { text-align: center; margin-bottom: 48px; }
   .pillars-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
@@ -250,9 +249,9 @@
   .pillar-top.gov { background: var(--leaf-light); }
   .pillar-letter { font-family: var(--serif); font-size: 64px; color: rgba(255,255,255,0.15); line-height: 1; margin-bottom: 8px; }
   .pillar-name { font-family: var(--serif); font-size: 22px; color: var(--white); margin-bottom: 8px; }
-  .pillar-tagline { font-size: 13px; color: rgba(255,255,255,0.65); line-height: 1.6; font-weight: 300; }
+  .pillar-tagline { font-size: 13px; color: rgba(255,255,255,0.65); line-height: 1.6; font-weight: 400; }
   .pillar-items { background: var(--white); padding: 24px 28px; }
-  .pillar-item { display: flex; gap: 10px; font-size: 13px; color: var(--ink-soft); padding: 7px 0; border-bottom: 1px solid var(--canvas-warm); align-items: flex-start; line-height: 1.5; font-weight: 300; }
+  .pillar-item { display: flex; gap: 10px; font-size: 13px; color: var(--ink-soft); padding: 7px 0; border-bottom: 1px solid var(--canvas-warm); align-items: flex-start; line-height: 1.5; font-weight: 400; }
   .pillar-item:last-child { border-bottom: none; }
   .pillar-item::before { content: '→'; color: var(--leaf); font-size: 12px; flex-shrink: 0; margin-top: 1px; }
   .pillar-item.soc-item::before { color: var(--canvas-dark); }
@@ -260,11 +259,11 @@
   .cost-of-nothing { background: var(--canvas-dark); border-radius: 4px; padding: 64px; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; margin-bottom: 64px; }
   .con-left h3 { font-family: var(--serif); font-size: 36px; color: var(--white); line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 16px; }
   .con-left h3 em { font-style: italic; color: var(--leaf-pale); }
-  .con-left p { font-size: 15px; color: rgba(255,255,255,0.6); line-height: 1.8; font-weight: 300; }
+  .con-left p { font-size: 15px; color: rgba(255,255,255,0.6); line-height: 1.8; font-weight: 400; }
   .con-stats { display: flex; flex-direction: column; gap: 16px; }
   .con-stat { background: rgba(255,255,255,0.05); border-radius: 4px; padding: 20px 24px; border-left: 3px solid var(--leaf); }
   .con-stat-num { font-family: var(--serif); font-size: 32px; color: var(--white); line-height: 1; margin-bottom: 6px; }
-  .con-stat-desc { font-size: 13px; color: rgba(255,255,255,0.55); line-height: 1.6; font-weight: 300; }
+  .con-stat-desc { font-size: 13px; color: rgba(255,255,255,0.55); line-height: 1.6; font-weight: 400; }
   .gri-explainer { background: var(--white); border-radius: 4px; padding: 48px; }
   .gri-explainer-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
   .gri-steps { display: flex; flex-direction: column; gap: 0; margin-top: 24px; }
@@ -273,8 +272,8 @@
   .gri-step-num { width: 32px; height: 32px; border-radius: 50%; background: var(--leaf); color: var(--white); font-size: 13px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .gri-step-body { flex: 1; }
   .gri-step-title { font-size: 14px; font-weight: 500; color: var(--ink); margin-bottom: 4px; }
-  .gri-step-desc { font-size: 13px; color: var(--ink-soft); line-height: 1.65; font-weight: 300; }
-  .gri-right-content p { font-size: 15px; color: var(--ink-soft); line-height: 1.8; font-weight: 300; margin-bottom: 16px; }
+  .gri-step-desc { font-size: 13px; color: var(--ink-soft); line-height: 1.65; font-weight: 400; }
+  .gri-right-content p { font-size: 15px; color: var(--ink-soft); line-height: 1.8; font-weight: 400; margin-bottom: 16px; }
   .gri-stat-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 24px; }
   .gri-stat-card { background: var(--canvas); border-radius: 4px; padding: 18px; }
   .gri-stat-num { font-family: var(--serif); font-size: 28px; color: var(--leaf); line-height: 1; margin-bottom: 4px; }
@@ -285,36 +284,36 @@
   .form-success-check { width: 64px; height: 64px; border-radius: 50%; background: var(--leaf); display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; font-size: 28px; color: white; }
   .form-success h3 { font-family: var(--serif); font-size: 28px; color: var(--ink); margin-bottom: 12px; }
   .form-success h3 em { font-style: italic; color: var(--leaf); }
-  .form-success p { font-size: 15px; color: var(--ink-soft); line-height: 1.8; font-weight: 300; margin-bottom: 12px; }
+  .form-success p { font-size: 15px; color: var(--ink-soft); line-height: 1.8; font-weight: 400; margin-bottom: 12px; }
   .form-success-steps { text-align: left; margin: 24px 0; }
   .form-success-step { display: flex; gap: 14px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid var(--canvas-warm); }
   .form-success-step:last-child { border-bottom: none; }
   .form-success-num { width: 24px; height: 24px; border-radius: 50%; background: var(--leaf); color: white; font-size: 12px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px; }
-  .form-success-text { font-size: 14px; color: var(--ink-soft); line-height: 1.6; font-weight: 300; }
+  .form-success-text { font-size: 14px; color: var(--ink-soft); line-height: 1.6; font-weight: 400; }
   /* Illustrative case study */
   #case-study { background: var(--white); }
   .cs-label { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--amber); background: var(--amber-pale); padding: 6px 12px; border-radius: 3px; margin-bottom: 24px; }
-  .cs-intro { font-size: 15px; color: var(--ink-soft); font-weight: 300; line-height: 1.8; max-width: 760px; margin-bottom: 48px; }
+  .cs-intro { font-size: 15px; color: var(--ink-soft); font-weight: 400; line-height: 1.8; max-width: 760px; margin-bottom: 48px; }
   .cs-grid { display: grid; grid-template-columns: 340px 1fr; gap: 48px; align-items: start; }
   .cs-profile { background: var(--canvas); padding: 32px; border-radius: 4px; }
   .cs-profile-title { font-family: var(--serif); font-size: 20px; color: var(--ink); margin-bottom: 12px; }
   .cs-profile ul { list-style: none; }
-  .cs-profile li { font-size: 14px; color: var(--ink-soft); font-weight: 300; padding: 8px 0; border-bottom: 1px solid var(--canvas-warm); }
+  .cs-profile li { font-size: 14px; color: var(--ink-soft); font-weight: 400; padding: 8px 0; border-bottom: 1px solid var(--canvas-warm); }
   .cs-profile li span { display: block; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 2px; }
-  .cs-profile p { font-size: 14px; color: var(--ink-soft); font-weight: 300; line-height: 1.75; }
+  .cs-profile p { font-size: 14px; color: var(--ink-soft); font-weight: 400; line-height: 1.75; }
   .cs-steps { display: flex; flex-direction: column; gap: 2px; }
   .cs-step { background: var(--canvas); padding: 26px 30px; }
   .cs-step-head { display: flex; gap: 16px; align-items: center; margin-bottom: 10px; }
   .cs-step-num { width: 34px; height: 34px; border-radius: 50%; background: var(--leaf); color: var(--white); font-family: var(--serif); font-size: 18px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .cs-step-title { font-family: var(--serif); font-size: 21px; color: var(--ink); line-height: 1.2; }
   .cs-step-meta { font-size: 13px; color: var(--leaf); font-weight: 500; }
-  .cs-step p { font-size: 14px; color: var(--ink-soft); font-weight: 300; line-height: 1.75; margin-bottom: 10px; }
+  .cs-step p { font-size: 14px; color: var(--ink-soft); font-weight: 400; line-height: 1.75; margin-bottom: 10px; }
   .cs-result { font-size: 14px; color: var(--ink); line-height: 1.7; border-left: 3px solid var(--leaf-light); padding-left: 14px; }
   .cs-totals { display: grid; grid-template-columns: repeat(3,1fr); gap: 2px; margin-top: 40px; }
   .cs-totals > div { background: var(--canvas-dark); padding: 26px 28px; }
   .cs-total-num { font-family: var(--serif); font-size: 32px; color: var(--white); line-height: 1; margin-bottom: 6px; }
-  .cs-total-lbl { font-size: 13px; color: rgba(255,255,255,0.6); font-weight: 300; }
-  .cs-foot { margin-top: 24px; font-size: 15px; color: var(--ink-soft); font-weight: 300; }
+  .cs-total-lbl { font-size: 13px; color: rgba(255,255,255,0.6); font-weight: 400; }
+  .cs-foot { margin-top: 24px; font-size: 15px; color: var(--ink-soft); font-weight: 400; }
   .cs-foot a { color: var(--leaf); font-weight: 500; text-decoration: none; }
   @media (max-width: 900px) { .cs-grid, .cs-totals { grid-template-columns: 1fr; } }
   /* Founder */
@@ -326,13 +325,13 @@
   .founder-name { font-family: var(--serif); font-size: 26px; color: var(--ink); }
   .founder-role { font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--leaf); margin: 6px 0 20px; }
   .founder-facts { list-style: none; text-align: left; border-top: 1px solid var(--canvas-warm); padding-top: 16px; margin-bottom: 18px; }
-  .founder-facts li { font-size: 14px; color: var(--ink-soft); padding: 6px 0 6px 18px; position: relative; font-weight: 300; }
+  .founder-facts li { font-size: 14px; color: var(--ink-soft); padding: 6px 0 6px 18px; position: relative; font-weight: 400; }
   .founder-facts li::before { content: ''; position: absolute; left: 0; top: 14px; width: 7px; height: 7px; border-radius: 50%; background: var(--leaf-light); }
   .founder-links { display: flex; flex-direction: column; gap: 6px; }
   .founder-links a { font-size: 14px; color: var(--leaf); text-decoration: none; font-weight: 500; word-break: break-word; }
   .founder-sample { margin-top: 28px; background: var(--white); border-left: 3px solid var(--amber); padding: 22px 26px; }
   .founder-sample-title { font-family: var(--serif); font-size: 20px; color: var(--ink); margin-bottom: 6px; }
-  .founder-sample p { font-size: 14px; color: var(--ink-soft); font-weight: 300; line-height: 1.7; margin-bottom: 10px; }
+  .founder-sample p { font-size: 14px; color: var(--ink-soft); font-weight: 400; line-height: 1.7; margin-bottom: 10px; }
   .founder-sample-link { font-size: 14px; font-weight: 500; color: var(--leaf); text-decoration: none; }
   .contact-direct a { color: var(--leaf); text-decoration: none; font-weight: 500; }
   .footer-contact { margin-top: 18px; display: flex; flex-direction: column; gap: 6px; }
@@ -343,13 +342,13 @@
   footer { background: var(--canvas-dark); padding: 60px 48px; }
   .footer-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 60px; }
   .footer-logo { font-family: var(--serif); font-size: 26px; color: var(--white); margin-bottom: 12px; }
-  .footer-tagline { font-size: 13px; color: rgba(255,255,255,0.4); font-weight: 300; line-height: 1.6; }
+  .footer-tagline { font-size: 13px; color: rgba(255,255,255,0.4); font-weight: 400; line-height: 1.6; }
   .footer-col-title { font-size: 11px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,0.35); margin-bottom: 16px; }
   .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-  .footer-links a { font-size: 14px; color: rgba(255,255,255,0.55); text-decoration: none; font-weight: 300; transition: color .2s; }
+  .footer-links a { font-size: 14px; color: rgba(255,255,255,0.55); text-decoration: none; font-weight: 400; transition: color .2s; }
   .footer-links a:hover { color: var(--white); }
   .footer-bottom { max-width: 1100px; margin: 48px auto 0; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08); display: flex; justify-content: space-between; align-items: center; }
-  .footer-bottom p { font-size: 13px; color: rgba(255,255,255,0.3); font-weight: 300; }
+  .footer-bottom p { font-size: 13px; color: rgba(255,255,255,0.3); font-weight: 400; }
 
   /* Phone layout */
   @media (max-width: 900px) {
@@ -374,63 +373,57 @@
   .fade-up-3 { animation: fadeUp .7s .3s ease both; }
   .fade-up-4 { animation: fadeUp .7s .45s ease both; }
 </style>
+<link rel="stylesheet" href="/world/world.css">
 </head>
 <body>
 
 <!-- NAV -->
-<nav>
-  <a class="nav-logo" href="/"><img src="/img/sustaina-mark.png" alt="" width="29" height="32">Sustaina Partners</a>
+<nav aria-label="Main">
+  <a class="nav-logo" href="/"><img src="/img/sustaina-mark-white.png" alt="" width="29" height="32">Sustaina Partners</a>
   <ul class="nav-links">
-    <li><a href="#about">About</a></li>
     <li><a href="#services">Services</a></li>
     <li><a href="#pricing">Pricing</a></li>
-    <li><a href="#esg-education">Why ESG</a></li>
-    <li><a href="#assessment">Assessment</a></li>
     <li><a href="#process">Our process</a></li>
-    <li><a href="#contact">Contact</a></li>
+    <li><a href="#esg-education">Why ESG</a></li>
+    <li><a href="#founder">About</a></li>
   </ul>
   <a href="#contact" class="nav-cta">Start a conversation</a>
+  <details class="nav-menu">
+    <summary>Menu</summary>
+    <div><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#process">Our process</a><a href="#esg-education">Why ESG</a><a href="#founder">About</a><a href="#assessment">Free assessment</a><a href="#contact">Contact</a></div>
+  </details>
 </nav>
 
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-bg-text">ESG</div>
-  <div class="hero-grid">
-    <div>
-      <div class="hero-eyebrow fade-up">ESG Advisory & GRI Reporting</div>
-      <h1 class="hero-h1 fade-up-2">Sustainability that's <em>built to last</em> — for manufacturers who make real things.</h1>
-      <p class="hero-p fade-up-3">Sustaina Partners is a Metro Atlanta-based ESG advisory and GRI sustainability reporting firm serving Georgia and U.S. mid-market manufacturers. From Scope 1 and 2 emissions inventories and OEM supplier questionnaires to published GRI reports, we handle your data, strategy, and disclosures — end to end.</p>
-      <div class="hero-actions fade-up-4">
-        <a href="#assessment" class="btn-primary">Take the Free ESG Assessment</a>
-        <a href="#services" class="btn-ghost">See our services</a>
+<!-- WORLD STAGE: globe stays in place while the two panels scroll over it -->
+<div class="stage" id="stage">
+  <div class="stage-globe" aria-hidden="true"><canvas id="globe-gl"></canvas><canvas id="globe-arcs"></canvas></div>
+  <section class="stage-panel" id="hero">
+    <div class="stage-copy">
+      <h1>Your customers are global. Their emissions questions land on your desk.</h1>
+      <p>Sustaina Partners prepares emissions inventories, supplier questionnaires and GRI reports for mid-market manufacturers in Georgia and across the U.S. Every project has a fixed fee.</p>
+      <div class="hero-actions">
+        <a href="#assessment" class="btn-primary">Take the free ESG assessment</a>
+        <a href="#pricing" class="btn-line">See prices</a>
       </div>
     </div>
-    <div class="hero-card fade-up-3">
-      <div class="hero-card-label">Why manufacturers choose Sustaina Partners</div>
-      <div class="hero-stat">
-        <div class="hero-stat-num">GRI</div>
-        <div class="hero-stat-desc">Global Reporting Initiative — the world's most widely used sustainability framework, anchoring every engagement</div>
+  </section>
+  <section class="stage-panel" id="world">
+    <div class="stage-copy">
+      <h2>Where the questions start</h2>
+      <p>Most mid-market manufacturers aren&rsquo;t covered by these rules directly. Their largest customers often are, and those customers need numbers from their suppliers. Pick a place to see why.</p>
+      <div class="places" id="places">
+        <div class="place"><button type="button" aria-expanded="true" aria-controls="pl-eu" data-place="eu">European Union</button>
+          <div class="place-body" id="pl-eu"><p>The EU&rsquo;s sustainability reporting law (CSRD) covers companies with more than 1,000 employees and over &euro;450 million in turnover. It also limits how much they can ask of smaller suppliers, which makes a focused, well-documented answer worth having ready.</p></div></div>
+        <div class="place"><button type="button" aria-expanded="false" aria-controls="pl-ca" data-place="ca">California</button>
+          <div class="place-body" id="pl-ca" hidden><p>SB 253 applies to U.S. companies with over $1 billion in revenue that do business in California. Reporting on their own emissions started in 2026. Supply-chain emissions, known as Scope 3, begin in 2027.</p></div></div>
+        <div class="place"><button type="button" aria-expanded="false" aria-controls="pl-jp" data-place="jp">Japan</button>
+          <div class="place-body" id="pl-jp" hidden><p>The largest companies on Tokyo&rsquo;s Prime Market must report under Japan&rsquo;s new sustainability standards from the fiscal year ending March 2027, with smaller listed companies following in stages.</p></div></div>
+        <div class="place"><button type="button" aria-expanded="false" aria-controls="pl-ww" data-place="ww">Everywhere else</button>
+          <div class="place-body" id="pl-ww" hidden><p>No law is needed for a customer to ask. CDP, EcoVadis and custom buyer portals reach suppliers in every region, and the deadline is set by the customer.</p></div></div>
       </div>
-      <div class="hero-stat">
-        <div class="hero-stat-num">100%</div>
-        <div class="hero-stat-desc">Manufacturing-focused — we know your operations, your metrics, and your pressures</div>
-      </div>
-      <div class="hero-stat">
-        <div class="hero-stat-num">Year-round</div>
-        <div class="hero-stat-desc">We stay engaged between reports — not just at publication time</div>
-      </div>
+      <a href="#pricing" class="stage-link">Answer one with a Supplier Emissions Response, $7,000 for one facility</a>
     </div>
-  </div>
-</section>
-
-<!-- INTRO BAND -->
-<div class="intro-band">
-  <div class="container">
-    <p class="intro-band-quote">Your customers are asking. Your owners and lenders are asking. The question isn't <em>whether</em> you need ESG — it's whether you have the right partner to get it right.</p>
-    <div class="intro-band-right">
-      <p>Sustaina Partners was built for mid-market manufacturers who face the same ESG expectations as large enterprises — but don't have a sustainability team sitting in-house. We give you that expertise without adding headcount.</p>
-    </div>
-  </div>
+  </section>
 </div>
 
 <!-- ABOUT -->
@@ -628,11 +621,11 @@
   .price-badge.enterprise { background: var(--canvas-dark); color: rgba(255,255,255,0.7); }
   .price-name { font-family: var(--serif); font-size: 22px; color: var(--ink); margin-bottom: 10px; line-height: 1.2; }
   .price-amount { font-family: var(--serif); font-size: 42px; color: var(--ink); line-height: 1; margin-bottom: 6px; letter-spacing: -0.02em; }
-  .price-period { font-size: 13px; color: var(--ink-muted); margin-bottom: 28px; font-weight: 300; }
+  .price-period { font-size: 13px; color: var(--ink-muted); margin-bottom: 28px; font-weight: 400; }
   .price-divider { height: 1px; background: rgba(0,0,0,0.08); margin-bottom: 24px; }
   .price-card.featured .price-divider { background: rgba(255,255,255,0.15); }
   .price-features { list-style: none; padding: 0; margin: 0; }
-  .price-features li { font-size: 14px; color: var(--ink-soft); padding: 8px 0; border-bottom: 1px solid var(--canvas-warm); display: flex; align-items: flex-start; gap: 10px; line-height: 1.5; font-weight: 300; }
+  .price-features li { font-size: 14px; color: var(--ink-soft); padding: 8px 0; border-bottom: 1px solid var(--canvas-warm); display: flex; align-items: flex-start; gap: 10px; line-height: 1.5; font-weight: 400; }
   .price-features li:last-child { border-bottom: none; }
   .price-features li::before { content: '✓'; color: var(--leaf); font-weight: 600; font-size: 13px; flex-shrink: 0; margin-top: 1px; }
   .price-cta { display: block; margin-top: 28px; text-align: center; font-size: 14px; font-weight: 500; padding: 12px 24px; border-radius: 4px; text-decoration: none; transition: all .2s; }
@@ -649,14 +642,14 @@
   .partner-features { columns: 2; column-gap: 32px; align-self: center; }
   .partner-features li { break-inside: avoid; }
   @media (max-width: 900px) { .partner-band { grid-template-columns: 1fr; margin-top: 0; } .partner-features { columns: 1; } }
-  .pricing-note { text-align: center; font-size: 14px; color: var(--ink-muted); font-weight: 300; max-width: 600px; margin: 0 auto; line-height: 1.8; }
+  .pricing-note { text-align: center; font-size: 14px; color: var(--ink-muted); font-weight: 400; max-width: 600px; margin: 0 auto; line-height: 1.8; }
   .pricing-addons { max-width: 1100px; margin: 48px auto 0; }
   .addons-label { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 16px; display: flex; align-items: center; gap: 12px; }
   .addons-label::after { content: ''; flex: 1; height: 1px; background: var(--canvas-warm); }
   .addons-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 2px; }
   .addon-item { background: var(--canvas); padding: 18px 22px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
   .addon-left .addon-name { font-size: 14px; font-weight: 500; color: var(--ink); margin-bottom: 3px; }
-  .addon-left .addon-desc { font-size: 12px; color: var(--ink-muted); font-weight: 300; }
+  .addon-left .addon-desc { font-size: 12px; color: var(--ink-muted); font-weight: 400; }
   .addon-price { font-size: 14px; font-weight: 500; color: var(--leaf); white-space: nowrap; }
 </style>
 
@@ -715,7 +708,7 @@
     <div class="pricing-header">
       <div class="section-eyebrow" style="justify-content:center">Transparent pricing</div>
       <h2 class="section-h2">Fixed fees. <em>No surprises.</em></h2>
-      <p style="font-size:16px;color:var(--ink-soft);max-width:580px;margin:0 auto;font-weight:300;line-height:1.8;">Every engagement is fixed-fee — you know exactly what you're investing before we begin. No hourly billing, no scope creep invoices.</p>
+      <p style="font-size:16px;color:var(--ink-soft);max-width:580px;margin:0 auto;font-weight: 400;line-height:1.8;">Every engagement is fixed-fee — you know exactly what you're investing before we begin. No hourly billing, no scope creep invoices.</p>
     </div>
 
     <div class="pricing-grid">
@@ -905,7 +898,7 @@
   <div class="container">
     <div class="section-eyebrow">How we work</div>
     <h2 class="section-h2" style="max-width:600px">From first conversation to published report — and everything after.</h2>
-    <p style="font-size:15px;color:rgba(255,255,255,0.65);max-width:680px;font-weight:300;line-height:1.8;margin:-8px 0 32px;">Timeline shown for a GRI Report &mdash; Core (about 20 weeks). GRI Essentials takes about 12 weeks, an ESG Readiness Report 4&ndash;6 weeks, and a Supplier Emissions Response about 30 days from data receipt.</p>
+    <p style="font-size:15px;color:rgba(255,255,255,0.65);max-width:680px;font-weight: 400;line-height:1.8;margin:-8px 0 32px;">Timeline shown for a GRI Report &mdash; Core (about 20 weeks). GRI Essentials takes about 12 weeks, an ESG Readiness Report 4&ndash;6 weeks, and a Supplier Emissions Response about 30 days from data receipt.</p>
     <div class="process-steps">
       <div class="process-step">
         <div class="process-step-num">01</div>
@@ -1095,8 +1088,8 @@
       <h2 class="section-h2" style="margin-bottom:32px">What is <em>GRI reporting</em> and why does it matter?</h2>
       <div class="gri-explainer-inner">
         <div>
-          <p style="font-size:15px;color:var(--ink-soft);line-height:1.8;font-weight:300;margin-bottom:24px">The Global Reporting Initiative (GRI) is the world's most widely used sustainability reporting framework — adopted by over 10,000 organizations in more than 100 countries. A GRI-aligned sustainability report is the universally recognized way to disclose your ESG performance to customers, investors, regulators, and the public.</p>
-          <p style="font-size:15px;color:var(--ink-soft);line-height:1.8;font-weight:300;margin-bottom:24px">Unlike proprietary frameworks, GRI is open, transparent, and globally trusted. When your customer's procurement team asks for ESG disclosure, a GRI report is the answer they recognize and accept.</p>
+          <p style="font-size:15px;color:var(--ink-soft);line-height:1.8;font-weight: 400;margin-bottom:24px">The Global Reporting Initiative (GRI) is the world's most widely used sustainability reporting framework — adopted by over 10,000 organizations in more than 100 countries. A GRI-aligned sustainability report is the universally recognized way to disclose your ESG performance to customers, investors, regulators, and the public.</p>
+          <p style="font-size:15px;color:var(--ink-soft);line-height:1.8;font-weight: 400;margin-bottom:24px">Unlike proprietary frameworks, GRI is open, transparent, and globally trusted. When your customer's procurement team asks for ESG disclosure, a GRI report is the answer they recognize and accept.</p>
           <div class="gri-stat-row">
             <div class="gri-stat-card"><div class="gri-stat-num">10,000+</div><div class="gri-stat-lbl">organizations globally publish GRI-aligned reports</div></div>
             <div class="gri-stat-card"><div class="gri-stat-num">100+</div><div class="gri-stat-lbl">countries represented in the GRI reporting community</div></div>
@@ -1129,7 +1122,7 @@
 .asg-intro { text-align: center; margin-bottom: 48px; }
 .asg-intro .section-eyebrow { justify-content: center; }
 .asg-intro .section-h2 { color: var(--white); }
-.asg-intro p { font-size: 16px; color: rgba(255,255,255,0.6); max-width: 580px; margin: 0 auto 24px; line-height: 1.75; font-weight: 300; }
+.asg-intro p { font-size: 16px; color: rgba(255,255,255,0.6); max-width: 580px; margin: 0 auto 24px; line-height: 1.75; font-weight: 400; }
 .asg-meta { display: flex; justify-content: center; gap: 32px; margin-bottom: 48px; flex-wrap: wrap; }
 .asg-meta-item { display: flex; align-items: center; gap: 8px; font-size: 13px; color: rgba(255,255,255,0.45); }
 .asg-meta-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--leaf-light); }
@@ -1155,12 +1148,12 @@
 .asg-section-eyebrow::after { content: ''; flex: 0 0 20px; height: 1px; background: var(--amber); }
 .asg-section-title { font-family: var(--serif); font-size: 28px; color: var(--ink); line-height: 1.15; letter-spacing: -0.01em; margin-bottom: 8px; }
 .asg-section-title em { font-style: italic; color: var(--leaf); }
-.asg-section-desc { font-size: 14px; color: var(--ink-soft); line-height: 1.75; margin-bottom: 28px; max-width: 580px; font-weight: 300; }
+.asg-section-desc { font-size: 14px; color: var(--ink-soft); line-height: 1.75; margin-bottom: 28px; max-width: 580px; font-weight: 400; }
 
 /* Questions */
 .asg-question { margin-bottom: 28px; }
 .asg-q-label { font-size: 15px; font-weight: 500; color: var(--ink); margin-bottom: 4px; line-height: 1.5; }
-.asg-q-sub { font-size: 13px; color: var(--ink-muted); margin-bottom: 12px; line-height: 1.6; font-weight: 300; }
+.asg-q-sub { font-size: 13px; color: var(--ink-muted); margin-bottom: 12px; line-height: 1.6; font-weight: 400; }
 .asg-options { display: flex; flex-direction: column; gap: 8px; }
 .asg-option { display: flex; align-items: flex-start; gap: 14px; padding: 13px 16px; background: var(--canvas); border: 1.5px solid var(--canvas-warm); border-radius: 8px; cursor: pointer; transition: all .18s; user-select: none; }
 .asg-option:hover { border-color: var(--leaf-light); background: #eefaf4; }
@@ -1177,10 +1170,10 @@
 .asg-fg { display: flex; flex-direction: column; gap: 5px; }
 .asg-fg.full { grid-column: 1/-1; }
 .asg-label { font-size: 11px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-soft); }
-.asg-input { width:100%; padding: 12px 15px; border: 1.5px solid var(--canvas-warm); border-radius: 6px; font-family: var(--sans); font-size: 14px; font-weight: 300; color: var(--ink); background: var(--canvas); outline: none; transition: border-color .18s; }
+.asg-input { width:100%; padding: 12px 15px; border: 1.5px solid var(--canvas-warm); border-radius: 6px; font-family: var(--sans); font-size: 14px; font-weight: 400; color: var(--ink); background: var(--canvas); outline: none; transition: border-color .18s; }
 .asg-input:focus { border-color: var(--leaf); }
 .asg-input::placeholder { color: #bbb; }
-.asg-select { width:100%; padding: 12px 15px; border: 1.5px solid var(--canvas-warm); border-radius: 6px; font-family: var(--sans); font-size: 14px; font-weight: 300; color: var(--ink); background: var(--canvas); outline:none; appearance:none; cursor:pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236b7b6c' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position: right 14px center; }
+.asg-select { width:100%; padding: 12px 15px; border: 1.5px solid var(--canvas-warm); border-radius: 6px; font-family: var(--sans); font-size: 14px; font-weight: 400; color: var(--ink); background: var(--canvas); outline:none; appearance:none; cursor:pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236b7b6c' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position: right 14px center; }
 .asg-select:focus { border-color: var(--leaf); }
 
 /* Nav buttons */
@@ -1219,10 +1212,10 @@
 .asg-rec-p.medium { background: #fbefd0; color: #7a4a00; }
 .asg-rec-p.low { background: #e3f5ec; color: #057a51; }
 .asg-rec-title { font-size: 14px; font-weight: 500; color: var(--ink); margin-bottom: 3px; }
-.asg-rec-desc { font-size: 13px; color: var(--ink-muted); line-height: 1.6; font-weight: 300; }
+.asg-rec-desc { font-size: 13px; color: var(--ink-muted); line-height: 1.6; font-weight: 400; }
 .asg-cta-card { background: var(--amber-pale); border-radius: 10px; padding: 32px; text-align: center; border: 1px solid var(--leaf-pale); }
 .asg-cta-title { font-family: var(--serif); font-size: 24px; color: var(--ink); margin-bottom: 10px; }
-.asg-cta-desc { font-size: 14px; color: var(--ink-soft); margin-bottom: 22px; line-height: 1.7; max-width: 480px; margin-left: auto; margin-right: auto; font-weight: 300; }
+.asg-cta-desc { font-size: 14px; color: var(--ink-soft); margin-bottom: 22px; line-height: 1.7; max-width: 480px; margin-left: auto; margin-right: auto; font-weight: 400; }
 .asg-cta-btn { display: inline-block; background: var(--leaf); color: var(--white); font-size: 15px; font-weight: 500; padding: 13px 32px; border-radius: 6px; text-decoration: none; font-family: var(--sans); transition: background .18s; border: none; cursor: pointer; }
 .asg-cta-btn:hover { background: var(--leaf-light); }
 .asg-cta-sub { font-size: 12px; color: var(--ink-muted); margin-top: 10px; }
@@ -1480,7 +1473,7 @@
         </div>
         <div class="asg-result-card">
           <div class="asg-result-card-title">What this means for you</div>
-          <div id="asg-meaning" style="font-size:14px;color:var(--ink-soft);line-height:1.75;font-weight:300"></div>
+          <div id="asg-meaning" style="font-size:14px;color:var(--ink-soft);line-height:1.75;font-weight: 400"></div>
         </div>
       </div>
       <div class="asg-recs">
@@ -1691,15 +1684,15 @@ function asgRestart() {
         <div class="contact-info">
           <div class="contact-info-item">
             <div class="contact-info-label">What to expect</div>
-            <div class="contact-info-value" style="font-size:15px;color:var(--ink-soft);font-weight:300;line-height:1.75">A 45-minute conversation with Nate Lewis, founder of Sustaina Partners. We'll review your current ESG position, identify your most pressing gaps, and give you an honest assessment of what a GRI reporting program would look like for your company — no obligation.</div>
+            <div class="contact-info-value" style="font-size:15px;color:var(--ink-soft);font-weight: 400;line-height:1.75">A 45-minute conversation with Nate Lewis, founder of Sustaina Partners. We'll review your current ESG position, identify your most pressing gaps, and give you an honest assessment of what a GRI reporting program would look like for your company — no obligation.</div>
           </div>
           <div class="contact-info-item">
             <div class="contact-info-label">Who we work with</div>
-            <div class="contact-info-value" style="font-size:15px;color:var(--ink-soft);font-weight:300;line-height:1.75">Mid-market manufacturers and supply chain businesses with $10M–$500M in annual revenue, typically with 50–2,000 employees, across sectors including industrial equipment, food & beverage, chemicals, metals, packaging, and consumer goods.</div>
+            <div class="contact-info-value" style="font-size:15px;color:var(--ink-soft);font-weight: 400;line-height:1.75">Mid-market manufacturers and supply chain businesses with $10M–$500M in annual revenue, typically with 50–2,000 employees, across sectors including industrial equipment, food & beverage, chemicals, metals, packaging, and consumer goods.</div>
           </div>
           <div class="contact-info-item">
             <div class="contact-info-label">Reach us directly</div>
-            <div class="contact-info-value contact-direct" style="font-size:15px;color:var(--ink-soft);font-weight:300;line-height:1.9">
+            <div class="contact-info-value contact-direct" style="font-size:15px;color:var(--ink-soft);font-weight: 400;line-height:1.9">
               <a href="mailto:info@sustainapartnersgri.com">info@sustainapartnersgri.com</a><br>
               <a href="tel:+13364579034">336-457-9034</a><br>
               Based in metro Atlanta, Georgia &middot; serving manufacturers nationwide
@@ -1839,10 +1832,11 @@ function asgRestart() {
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2026 Sustaina Partners. All rights reserved.</p>
+    <p>© 2026 Sustaina Partners. All rights reserved. Earth imagery: NASA.</p>
     <p class="footer-legal"><a href="/privacy">Privacy policy</a><a href="/terms">Website terms</a></p>
   </div>
 </footer>
 
+<script src="/world/globe.js" defer></script>
 </body>
 </html>
