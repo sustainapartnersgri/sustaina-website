@@ -62,6 +62,13 @@
       im.src = src;
     });
   }
+  /* No WebGL: use pre-rendered pictures of the same views (world/globe-*.webp, radius = 40% of width) */
+  var stills = {};
+  function stillGlobe(x, g) {
+    var im = stills[mode];
+    if (!im) { im = stills[mode] = new Image(); im.onload = function () { draw(performance.now()); }; im.src = '/world/globe-' + mode + '.webp'; }
+    if (im.complete && im.naturalWidth) x.drawImage(im, g.x - g.r * 1.25, g.y - g.r * 1.25, g.r * 2.5, g.r * 2.5);
+  }
   function size() {
     D = Math.min(devicePixelRatio || 1, 1.75);
     var b = glc.parentNode; W = b.clientWidth; H = b.clientHeight;
@@ -99,6 +106,7 @@
     }
     x.setTransform(D, 0, 0, D, 0, 0); x.clearRect(0, 0, W, H);
     if (gl && loaded < 3) return;
+    if (!gl) stillGlobe(x, g);
     x.lineCap = 'round'; x.font = '500 13px Inter, system-ui, sans-serif'; x.textBaseline = 'middle';
     FROM[mode].forEach(function (f, i) {
       var P = f.pts.map(function (p) { return project(p, g); }), n = P.length - 1;
@@ -131,6 +139,7 @@
   }
   function target(now) {
     var v = VIEW[mode].slice();
+    if (!gl) { cur = v.slice(); return v; }
     if (!still) v[0] += Math.sin((now - t0) / 9000) * (mode === 'all' ? 9 : 2.5);
     v[0] += drag[0]; v[1] = Math.max(-80, Math.min(80, v[1] + drag[1])); return v;
   }
@@ -155,8 +164,8 @@
   new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }).observe(stage);
 
   var from = null, box = glc.parentNode;
-  box.style.cursor = 'grab';
-  box.addEventListener('pointerdown', function (e) { if (e.pointerType === 'touch') return; from = [e.clientX, e.clientY, drag[0], drag[1]]; box.setPointerCapture(e.pointerId); box.style.cursor = 'grabbing'; });
+  box.style.cursor = gl ? 'grab' : '';
+  box.addEventListener('pointerdown', function (e) { if (!gl || e.pointerType === 'touch') return; from = [e.clientX, e.clientY, drag[0], drag[1]]; box.setPointerCapture(e.pointerId); box.style.cursor = 'grabbing'; });
   box.addEventListener('pointermove', function (e) { if (!from) return; drag = [from[2] - (e.clientX - from[0]) * .3, from[3] + (e.clientY - from[1]) * .3]; refresh(); });
   ['pointerup', 'pointercancel'].forEach(function (n) { box.addEventListener(n, function () { from = null; box.style.cursor = 'grab'; }); });
   var menu = document.querySelector('.nav-menu');
@@ -164,6 +173,6 @@
 
   size(); initGL(); addEventListener('resize', function () { size(); refresh(); });
   scrolled();
-  window.__globe = { still: function (m, view, g, s) { if (s) sun = s; visible = false; mode = m; cur = view || VIEW[m].slice(); if (g) geo = function () { return g; }; born = -1e9; draw(performance.now()); return gl && glc.toDataURL('image/jpeg', .92); } };
+  window.__globe = { still: function (m, view, g, s) { if (s) sun = s; visible = false; mode = m; cur = view || VIEW[m].slice(); if (g) geo = function () { return g; }; born = -1e9; draw(performance.now()); return gl && glc.toDataURL(g && g.png ? 'image/png' : 'image/jpeg', .92); } };
   if (still) refresh(); else requestAnimationFrame(loop);
 })();
