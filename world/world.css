@@ -65,6 +65,7 @@ html .process-step-num { color: var(--mint); font-size: 28px; }
 html .process-step-desc, html .con-left p, html .con-stat-desc { color: #c8dace; font-size: 15px; }
 
 html #assessment .section-eyebrow { color: var(--mint) !important; }
+html .price-card.featured .price-badge { background: #fff; color: #057a51; }
 html .price-card.featured .price-features li, html .price-card.featured .price-features li::before { color: #fff; }
 
 /* GRI band over a river */
